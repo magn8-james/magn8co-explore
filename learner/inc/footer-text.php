@@ -1,0 +1,1 @@
+&copy; <?php echo date('Y');?> all rights reserved - <span class="green-text">powered by magn8</span> 

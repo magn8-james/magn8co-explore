@@ -1,0 +1,22 @@
+{
+  "workbench.colorCustomizations": {
+    "editorIndentGuide.activeBackground1": "#FFC400",
+    "editorIndentGuide.activeBackground2": "#FFC400",
+    "editorIndentGuide.activeBackground3": "#FFC400",
+    "editorIndentGuide.activeBackground4": "#FFC400",
+    "editorIndentGuide.activeBackground5": "#FFC400",
+    "editorIndentGuide.activeBackground6": "#FFC400",
+
+    // non-active indent guide colors
+    "editorIndentGuide.background1": "#777777",
+    "editorIndentGuide.background2": "#777777",
+    "editorIndentGuide.background3": "#777777",
+    "editorIndentGuide.background4": "#777777",
+    "editorIndentGuide.background5": "#777777",
+    "editorIndentGuide.background6": "#777777",
+
+    "editorLineNumber.foreground": "#777777",
+    "editorLineNumber.activeForeground": "#FFC400"
+  },
+  "php.version": "7.4"
+}

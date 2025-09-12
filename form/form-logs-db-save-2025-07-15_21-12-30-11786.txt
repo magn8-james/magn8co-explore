@@ -1,0 +1,68 @@
+=== DATABASE OPERATIONS LOG ===
+Timestamp: 2025-07-15 21:12:30
+Learner ID: 11786
+
+✓ Updated leads table: Jon Prendergast updated 1 record in 'leads'.
+✓ Status updated from 'New Application' to 'Application Form Completed': Jon Prendergast updated 1 record in 'leads'.
+✓ Updated onboarding_contact_details: Jon Prendergast updated 1 record in 'onboarding_contact_details'.
+✓ Updated onboarding_address: Jon Prendergast updated 1 record in 'onboarding_address'.
+✓ Inserted onboarding_emergency_contact: Jon Prendergast inserted a new record into 'onboarding_emergency_contact' with an ID of '766'.
+✓ Inserted onboarding_prior_attainments: Jon Prendergast inserted a new record into 'onboarding_prior_attainments' with an ID of '880'.
+✓ Inserted onboarding_lldd_health: Jon Prendergast inserted a new record into 'onboarding_lldd_health' with an ID of '884'.
+✓ Inserted onboarding_criminal_convictions: Jon Prendergast inserted a new record into 'onboarding_criminal_convictions' with an ID of '862'.
+✓ Inserted onboarding_residence_eligibility: Jon Prendergast inserted a new record into 'onboarding_residence_eligibility' with an ID of '864'.
+✓ Inserted onboarding_equal_opportunities: Jon Prendergast inserted a new record into 'onboarding_equal_opportunities' with an ID of '879'.
+✓ Inserted onboarding_personal_goals: Jon Prendergast inserted a new record into 'onboarding_personal_goals' with an ID of '766'.
+✓ Cleared existing health problems for learner 11786
+✓ Inserted health problem 5: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '260'.
+✓ Inserted health problem 6: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '261'.
+✓ Inserted health problem 7: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '262'.
+✓ Set health problem 6 as primary: Jon Prendergast updated 1 record in 'onboarding_health_problems'.
+✓ File uploaded successfully: /learner_docs/nrzmgS7LxCNglqNT_test.pdf
+✓ Inserted learner_docs record: Jon Prendergast inserted a new record into 'learner_docs' with an ID of '167'.
+
+=== FORM DATA SUMMARY ===
+title: 1
+other_title: 
+first_name: Test
+middle_name: 
+last_name: Magn8 2
+date_of_birth: 01/01/2000
+email: alfie@magn8.co.uk
+legal_sex: Male
+phone_number: 07518868576
+ni_number: AB13245CD
+address: Unit 8
+postal_code: BB5 2AL
+next_of_kin_first_name: Test
+next_of_kin_last_name: Test
+relationship: 13
+next_of_kin_contact: 07518868576
+highest_education: 2
+ict_qualification: Level 2+
+maths_qualification: Level 2+
+english_qualification: Level 1
+learning_programme: No
+existing_qualifications: No
+ehcp: No
+convictions: No
+local_authority: No
+benefits: No
+residency_status: UK national
+household_status: None apply
+ethnicity: 31
+why_apprenticeship: Test
+health_condition: 1
+health_problems: 5, 6, 7
+health_most_impact: 6
+support_needed: Test Support
+job_role: Test Role
+role_type: New role
+start_date: 17/07/2025
+contracted_hours: 5
+identification_form: Passport
+contact_preference: No
+uploaded_file: /learner_docs/nrzmgS7LxCNglqNT_test.pdf
+
+=== END OF DATABASE OPERATIONS ===
+✓ Welcome email sent successfully to learner 11786

@@ -1,0 +1,33 @@
+<?php
+include '../load_api.php'; 
+error_reporting(E_ALL);
+ini_set("display_errors", 1);
+
+$leads = $scdb->get_results("SELECT * FROM on_ilr");
+foreach($leads as $lead){
+	
+	//CHECK FOR A RECORD
+	$check = $scdb->get_var("SELECT COUNT(*) FROM onboarding_equal_opportunities WHERE leadID = '".$lead->learnerID."'");
+	if($check || $check >= 1){
+		
+		//UPDATE ONBOARDING ADDRESS
+		$udpated = $scdb->query("UPDATE onboarding_equal_opportunities SET ethnicity = '".$lead->ethnicity."' WHERE leadID = '".$lead->learnerID."'");
+		
+	} else {
+		
+		//UPDATE ONBOARDING ADDRESS
+		$inserted = $scdb->insert('onboarding_equal_opportunities',[
+			'leadID' => $lead->learnerID,
+			'ethnicity' => $lead->ethnicity
+		]);
+	}
+	
+
+
+}
+
+
+
+echo "DONE";
+end;
+?>

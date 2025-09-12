@@ -1,0 +1,63 @@
+=== DATABASE OPERATIONS LOG ===
+Timestamp: 2025-06-30 15:34:41
+Learner ID: 11773
+
+✓ Updated leads table: Jon Prendergast updated 1 record in 'leads'.
+✓ Updated onboarding_contact_details: Jon Prendergast updated 1 record in 'onboarding_contact_details'.
+✓ Updated onboarding_address: Jon Prendergast updated 1 record in 'onboarding_address'.
+✓ Updated onboarding_emergency_contact: Jon Prendergast updated 1 record in 'onboarding_emergency_contact'.
+✓ Updated onboarding_prior_attainments: Jon Prendergast updated 1 record in 'onboarding_prior_attainments'.
+✓ Updated onboarding_lldd_health: Jon Prendergast updated 1 record in 'onboarding_lldd_health'.
+✓ Updated onboarding_criminal_convictions: Jon Prendergast updated 1 record in 'onboarding_criminal_convictions'.
+✓ Updated onboarding_residence_eligibility: Jon Prendergast updated 1 record in 'onboarding_residence_eligibility'.
+✓ Updated onboarding_equal_opportunities: Jon Prendergast updated 1 record in 'onboarding_equal_opportunities'.
+✓ Updated onboarding_personal_goals: Jon Prendergast updated 1 record in 'onboarding_personal_goals'.
+✓ Cleared existing health problems for learner 11773
+✓ Inserted health problem 4: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '165'.
+✓ Inserted health problem 5: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '166'.
+✓ Inserted health problem 7: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '167'.
+✓ Inserted health problem 8: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '168'.
+
+=== FORM DATA SUMMARY ===
+title: 1
+other_title: 
+first_name: Luke 
+middle_name: james 
+last_name: Carty
+date_of_birth: 05/06/1990
+email: lukecarty161@gmail.com
+legal_sex: Male
+phone_number: 07501202915
+ni_number: QQ123456C
+address: 26 coppice view
+postal_code: BD10 8UF
+next_of_kin_first_name: test
+next_of_kin_last_name: luke
+relationship: 5
+next_of_kin_contact: 074747444423
+highest_education: 10
+ict_qualification: Level 2+
+maths_qualification: Level 2+
+english_qualification: Level 2+
+learning_programme: Yes
+existing_qualifications: test
+ehcp: Yes
+convictions: Yes
+local_authority: Yes
+benefits: Yes
+residency_status: UK national in EEA
+household_status: No employment with children
+ethnicity: 31
+why_apprenticeship: testing
+health_condition: 1
+health_problems: 4, 5, 7, 8
+health_most_impact: 
+support_needed: test
+job_role: 232323
+role_type: New role
+start_date: 07/04/2025
+contracted_hours: 44
+identification_form: UK Biometric Residence Permit
+contact_preference: Yes
+
+=== END OF DATABASE OPERATIONS ===

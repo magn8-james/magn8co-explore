@@ -1,0 +1,74 @@
+[04-Dec-2023 12:11:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function getSegment() on null in /home/magn8designs/public_html/demo/inc/submit_ticket.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 6
+[04-Dec-2023 12:14:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function getSegment() on null in /home/magn8designs/public_html/demo/inc/submit_ticket.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 6
+[04-Dec-2023 12:14:42 UTC] PHP Warning:  Use of undefined constant PATH - assumed 'PATH' (this will throw an Error in a future version of PHP) in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 2
+[04-Dec-2023 12:14:42 UTC] PHP Warning:  require_once(PATH/inc/session.php): failed to open stream: No such file or directory in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 2
+[04-Dec-2023 12:14:42 UTC] PHP Fatal error:  require_once(): Failed opening required 'PATH/inc/session.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 2
+[04-Dec-2023 12:14:46 UTC] PHP Warning:  Use of undefined constant PATH - assumed 'PATH' (this will throw an Error in a future version of PHP) in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 2
+[04-Dec-2023 12:14:46 UTC] PHP Warning:  require_once(PATH/inc/session.php): failed to open stream: No such file or directory in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 2
+[04-Dec-2023 12:14:46 UTC] PHP Fatal error:  require_once(): Failed opening required 'PATH/inc/session.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 2
+[04-Dec-2023 12:15:46 UTC] PHP Warning:  require_once(/home/magn8designs/public_html/demo/inc/inc/session.php): failed to open stream: No such file or directory in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 3
+[04-Dec-2023 12:15:46 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/magn8designs/public_html/demo/inc/inc/session.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 3
+[04-Dec-2023 12:16:41 UTC] PHP Fatal error:  Uncaught Error: Class 'Aura\Session\SessionFactory' not found in /home/magn8designs/public_html/demo/inc/session.php:3
+Stack trace:
+#0 /home/magn8designs/public_html/demo/inc/submit_ticket.php(3): require_once()
+#1 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/session.php on line 3
+[04-Dec-2023 12:21:37 UTC] PHP Fatal error:  Uncaught Error: Class 'Aura\Session\SessionFactory' not found in /home/magn8designs/public_html/demo/inc/session.php:3
+Stack trace:
+#0 /home/magn8designs/public_html/demo/inc/submit_ticket.php(3): require_once()
+#1 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/session.php on line 3
+[04-Dec-2023 12:22:58 UTC] PHP Fatal error:  Uncaught Error: Class 'Aura\Session\SessionFactory' not found in /home/magn8designs/public_html/demo/inc/session.php:3
+Stack trace:
+#0 /home/magn8designs/public_html/demo/inc/submit_ticket.php(3): require_once()
+#1 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/session.php on line 3
+[04-Dec-2023 12:23:02 UTC] PHP Fatal error:  Uncaught Error: Class 'Aura\Session\SessionFactory' not found in /home/magn8designs/public_html/demo/inc/session.php:3
+Stack trace:
+#0 /home/magn8designs/public_html/demo/inc/submit_ticket.php(3): require_once()
+#1 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/session.php on line 3
+[04-Dec-2023 12:24:19 UTC] PHP Fatal error:  Uncaught Error: Class 'Aura\Session\SessionFactory' not found in /home/magn8designs/public_html/demo/inc/session.php:3
+Stack trace:
+#0 /home/magn8designs/public_html/demo/inc/submit_ticket.php(3): require_once()
+#1 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/session.php on line 3
+[04-Dec-2023 12:24:22 UTC] PHP Fatal error:  Uncaught Error: Class 'Aura\Session\SessionFactory' not found in /home/magn8designs/public_html/demo/inc/session.php:3
+Stack trace:
+#0 /home/magn8designs/public_html/demo/inc/submit_ticket.php(3): require_once()
+#1 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/session.php on line 3
+[04-Dec-2023 12:26:19 UTC] PHP Fatal error:  Uncaught Error: Class 'Aura\Session\src\SessionFactory' not found in /home/magn8designs/public_html/demo/inc/session.php:3
+Stack trace:
+#0 /home/magn8designs/public_html/demo/inc/submit_ticket.php(3): require_once()
+#1 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/session.php on line 3
+[04-Dec-2023 12:28:21 UTC] PHP Notice:  Undefined variable: scdb in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 11
+[04-Dec-2023 12:28:21 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_row() on null in /home/magn8designs/public_html/demo/inc/submit_ticket.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 11
+[04-Dec-2023 12:29:44 UTC] PHP Warning:  include(load.php): failed to open stream: No such file or directory in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 2
+[04-Dec-2023 12:29:44 UTC] PHP Warning:  include(): Failed opening 'load.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 2
+[04-Dec-2023 12:29:44 UTC] PHP Notice:  Undefined variable: scdb in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 12
+[04-Dec-2023 12:29:44 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_row() on null in /home/magn8designs/public_html/demo/inc/submit_ticket.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/submit_ticket.php on line 12
+[29-Jan-2024 14:48:28 UTC] PHP Warning:  include(load-hub.php): failed to open stream: No such file or directory in /home/magn8designs/public_html/demo/inc/view-ticket.php on line 2
+[29-Jan-2024 14:48:28 UTC] PHP Warning:  include(): Failed opening 'load-hub.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8designs/public_html/demo/inc/view-ticket.php on line 2
+[29-Jan-2024 14:48:28 UTC] PHP Notice:  Undefined variable: scdb in /home/magn8designs/public_html/demo/inc/view-ticket.php on line 8
+[29-Jan-2024 14:48:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_results() on null in /home/magn8designs/public_html/demo/inc/view-ticket.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/magn8designs/public_html/demo/inc/view-ticket.php on line 8
+[22-Apr-2024 14:12:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_results() on null in /home/magn8co/public_html/launch/inc/destination-status.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/magn8co/public_html/launch/inc/destination-status.php on line 14

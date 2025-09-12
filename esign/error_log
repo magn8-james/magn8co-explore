@@ -1,0 +1,1210 @@
+[24-May-2024 16:24:51 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM job_centres WHERE ID = ; in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[24-May-2024 16:24:51 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8co/public_html/qrt/esign/index.php on line 8
+[24-May-2024 16:25:39 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM job_centres WHERE ID = ; in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[24-May-2024 16:25:39 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8co/public_html/qrt/esign/index.php on line 8
+[24-May-2024 16:25:46 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM job_centres WHERE ID = ; in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[24-May-2024 16:25:46 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8co/public_html/qrt/esign/index.php on line 8
+[24-May-2024 16:25:49 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM job_centres WHERE ID = ; in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[24-May-2024 16:25:49 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8co/public_html/qrt/esign/index.php on line 8
+[24-May-2024 16:26:47 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8co/public_html/qrt/esign/index.php on line 8
+[24-May-2024 16:26:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function getCustomer() in /home/magn8co/public_html/qrt/esign/index.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/magn8co/public_html/qrt/esign/index.php on line 12
+[24-May-2024 16:35:01 UTC] PHP Warning:  array_merge(): Expected parameter 2 to be an array, null given in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:35:01 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:35:01 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(80): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(167): GeneratePDF->generate(NULL, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:37:31 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 15
+[24-May-2024 16:37:31 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 18
+[24-May-2024 16:37:31 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:37:31 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:37:31 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:37:31 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:37:31 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 29
+[24-May-2024 16:37:31 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 30
+[24-May-2024 16:37:31 UTC] PHP Notice:  Undefined variable: emp_data in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:37:31 UTC] PHP Warning:  array_merge(): Expected parameter 2 to be an array, null given in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:37:31 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:37:31 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(80): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(167): GeneratePDF->generate(NULL, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:38:43 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 15
+[24-May-2024 16:38:43 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 18
+[24-May-2024 16:38:43 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:38:43 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:38:43 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:38:43 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:38:43 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 29
+[24-May-2024 16:38:43 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 30
+[24-May-2024 16:38:43 UTC] PHP Notice:  Undefined variable: emp_data in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:38:43 UTC] PHP Warning:  array_merge(): Expected parameter 2 to be an array, null given in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:38:43 UTC] PHP Warning:  fopen(../uploaded_docs/25_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:38:43 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(80): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(167): GeneratePDF->generate(NULL, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:39:27 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 15
+[24-May-2024 16:39:27 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 18
+[24-May-2024 16:39:27 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:39:27 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:39:27 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:39:27 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:39:27 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 29
+[24-May-2024 16:39:27 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 30
+[24-May-2024 16:39:27 UTC] PHP Notice:  Undefined variable: emp_data in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:39:27 UTC] PHP Warning:  array_merge(): Expected parameter 2 to be an array, null given in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:39:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/qrt/esign/esign-paperwork.php:15) in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 176
+[24-May-2024 16:40:06 UTC] PHP Warning:  array_merge(): Expected parameter 2 to be an array, null given in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:40:06 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_TVCA_Certificate.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:40:06 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esignCertificate.php(121): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esignCertificate.php(96): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esignCertificate.php(209): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:40:39 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_TVCA_Certificate.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:40:39 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esignCertificate.php(121): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esignCertificate.php(96): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esignCertificate.php(209): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:42:44 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_TVCA_Certificate.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:42:44 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esignCertificate.php(121): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esignCertificate.php(96): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esignCertificate.php(209): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:46:33 UTC] PHP Warning:  array_merge(): Expected parameter 2 to be an array, null given in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:46:33 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:46:33 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(80): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(167): GeneratePDF->generate(NULL, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:48:30 UTC] PHP Warning:  array_merge(): Expected parameter 2 to be an array, null given in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:48:30 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:48:30 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(80): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(167): GeneratePDF->generate(NULL, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:48:42 UTC] PHP Warning:  array_merge(): Expected parameter 2 to be an array, null given in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:48:42 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:48:42 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(80): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(167): GeneratePDF->generate(NULL, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:48:59 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 15
+[24-May-2024 16:48:59 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 18
+[24-May-2024 16:48:59 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:48:59 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:48:59 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:48:59 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:48:59 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 29
+[24-May-2024 16:48:59 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 30
+[24-May-2024 16:48:59 UTC] PHP Notice:  Undefined variable: emp_data in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:48:59 UTC] PHP Warning:  array_merge(): Expected parameter 2 to be an array, null given in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 159
+[24-May-2024 16:48:59 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:48:59 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(80): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(167): GeneratePDF->generate(NULL, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 16:49:53 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 15
+[24-May-2024 16:49:53 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 18
+[24-May-2024 16:49:53 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:49:53 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 25
+[24-May-2024 16:49:53 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:49:53 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 28
+[24-May-2024 16:49:53 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 29
+[24-May-2024 16:49:53 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 30
+[24-May-2024 16:49:53 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 16:49:53 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(80): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(167): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 17:03:38 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 17:03:38 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(62): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(37): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(149): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 17:07:15 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 17:07:15 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(62): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(37): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(149): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 17:09:28 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_TVCA_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 17:09:28 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esignTVCA.php(80): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esignTVCA.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esignTVCA.php(202): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 17:15:23 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 17:15:23 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(62): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(37): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(149): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 17:25:49 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 17:25:49 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(62): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(37): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(149): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[24-May-2024 17:26:42 UTC] PHP Warning:  fopen(../uploaded_docs/25_Signed_Learner_Certificate.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[24-May-2024 17:26:42 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/qrt/esign/esignCertificate.php(121): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/qrt/esign/esignCertificate.php(96): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/qrt/esign/esignCertificate.php(209): GeneratePDF->generate(Array, '25')
+#6 {main}
+  thrown in /home/magn8co/public_html/qrt/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[25-May-2024 13:52:46 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 127
+[25-May-2024 13:52:46 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(132): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(67): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(255): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 13:55:24 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 126
+[25-May-2024 13:55:24 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(131): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(66): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(254): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 13:55:27 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 126
+[25-May-2024 13:55:27 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(131): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(66): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(254): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 13:55:32 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 126
+[25-May-2024 13:55:32 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(131): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(66): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(254): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 13:57:18 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 11
+[25-May-2024 13:57:18 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 18
+[25-May-2024 13:57:18 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 44
+[25-May-2024 13:57:18 UTC] PHP Notice:  Undefined index: redundacy in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 46
+[25-May-2024 13:57:18 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 185
+[25-May-2024 13:57:18 UTC] PHP Notice:  Undefined offset: 1 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 197
+[25-May-2024 13:57:18 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 197
+[25-May-2024 13:57:18 UTC] PHP Notice:  Undefined offset: 2 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 198
+[25-May-2024 13:57:18 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 198
+[25-May-2024 13:57:18 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 232
+[25-May-2024 13:57:18 UTC] PHP Notice:  Undefined variable: sig in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 251
+[25-May-2024 13:57:18 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 251
+[25-May-2024 13:57:18 UTC] PHP Notice:  Undefined variable: sig in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 252
+[25-May-2024 13:57:18 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 252
+[25-May-2024 13:57:18 UTC] PHP Notice:  getimagesize(): Read error! in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 123
+[25-May-2024 13:57:18 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 126
+[25-May-2024 13:57:18 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(131): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(66): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(254): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 14:02:08 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 126
+[25-May-2024 14:02:08 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(131): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(66): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(254): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 14:03:58 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 11
+[25-May-2024 14:03:58 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 18
+[25-May-2024 14:03:58 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 44
+[25-May-2024 14:03:58 UTC] PHP Notice:  Undefined index: redundacy in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 46
+[25-May-2024 14:03:58 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 184
+[25-May-2024 14:03:58 UTC] PHP Notice:  Undefined offset: 1 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 196
+[25-May-2024 14:03:58 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 196
+[25-May-2024 14:03:58 UTC] PHP Notice:  Undefined offset: 2 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 197
+[25-May-2024 14:03:58 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 197
+[25-May-2024 14:03:58 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 231
+[25-May-2024 14:03:58 UTC] PHP Notice:  Undefined variable: sig in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 251
+[25-May-2024 14:03:58 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 251
+[25-May-2024 14:03:58 UTC] PHP Notice:  Undefined variable: sig in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 252
+[25-May-2024 14:03:58 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 252
+[25-May-2024 14:03:59 UTC] PHP Notice:  getimagesize(): Read error! in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 123
+[25-May-2024 14:03:59 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 126
+[25-May-2024 14:03:59 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(131): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(66): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(254): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 14:09:35 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 11
+[25-May-2024 14:09:35 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 18
+[25-May-2024 14:09:35 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 45
+[25-May-2024 14:09:35 UTC] PHP Notice:  Undefined index: redundacy in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 47
+[25-May-2024 14:09:35 UTC] PHP Notice:  Undefined offset: 1 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 197
+[25-May-2024 14:09:35 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 197
+[25-May-2024 14:09:35 UTC] PHP Notice:  Undefined offset: 2 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 198
+[25-May-2024 14:09:35 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 198
+[25-May-2024 14:09:35 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 232
+[25-May-2024 14:09:35 UTC] PHP Notice:  Undefined variable: sig in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 252
+[25-May-2024 14:09:35 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 252
+[25-May-2024 14:09:35 UTC] PHP Notice:  Undefined variable: sig in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 253
+[25-May-2024 14:09:35 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 253
+[25-May-2024 14:09:36 UTC] PHP Notice:  getimagesize(): Read error! in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 124
+[25-May-2024 14:09:36 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 127
+[25-May-2024 14:09:36 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(132): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(67): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(255): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 14:12:08 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 99
+[25-May-2024 14:12:08 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(104): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(39): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(153): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 14:12:34 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 99
+[25-May-2024 14:12:34 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #88, 8)
+#2 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #88, './files/sig/tes...')
+#3 /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(104): FPDF->Image('./files/sig/tes...', 45, 175, NAN, 20)
+#5 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(39): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/qrt/esign/esign-paperwork.php(153): GeneratePDF->generate(Array, '42')
+#7 {main}
+  thrown in /home/magn8co/public_html/qrt/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[25-May-2024 14:13:49 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 11
+[25-May-2024 14:13:49 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 19
+[25-May-2024 14:13:49 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 46
+[25-May-2024 14:13:49 UTC] PHP Notice:  Undefined index: redundacy in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 48
+[25-May-2024 14:13:49 UTC] PHP Notice:  Undefined offset: 1 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 198
+[25-May-2024 14:13:49 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 198
+[25-May-2024 14:13:49 UTC] PHP Notice:  Undefined offset: 2 in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 199
+[25-May-2024 14:13:49 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 199
+[25-May-2024 14:13:49 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 233
+[25-May-2024 14:13:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/qrt/esign/esign-paperwork.php:11) in /home/magn8co/public_html/qrt/esign/esign-paperwork.php on line 265
+[26-May-2024 14:26:49 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND seclink =' at line 1 SELECT COUNT(*) FROM esign_details WHERE docID =  AND seclink = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[26-May-2024 14:26:49 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM learner_docs WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[26-May-2024 14:26:49 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[27-May-2024 22:35:14 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND seclink =' at line 1 SELECT COUNT(*) FROM esign_details WHERE docID =  AND seclink = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[27-May-2024 22:35:14 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM learner_docs WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[27-May-2024 22:35:14 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[28-May-2024 17:52:17 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND seclink =' at line 1 SELECT COUNT(*) FROM esign_details WHERE docID =  AND seclink = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[28-May-2024 17:52:17 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM learner_docs WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[28-May-2024 17:52:17 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[28-May-2024 18:32:45 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND seclink =' at line 1 SELECT COUNT(*) FROM esign_details WHERE docID =  AND seclink = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[28-May-2024 18:32:45 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM learner_docs WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[28-May-2024 18:32:45 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[29-May-2024 08:54:36 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND seclink =' at line 1 SELECT COUNT(*) FROM esign_details WHERE docID =  AND seclink = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[29-May-2024 08:54:36 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM learner_docs WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[29-May-2024 08:54:36 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[29-May-2024 20:21:43 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND seclink =' at line 1 SELECT COUNT(*) FROM esign_details WHERE docID =  AND seclink = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[29-May-2024 20:21:43 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM learner_docs WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[29-May-2024 20:21:43 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[02-Jun-2024 12:23:33 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND seclink =' at line 1 SELECT COUNT(*) FROM esign_details WHERE docID =  AND seclink = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[02-Jun-2024 12:23:33 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM learner_docs WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[02-Jun-2024 12:23:33 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[07-Jun-2024 11:42:55 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND seclink =' at line 1 SELECT COUNT(*) FROM esign_details WHERE docID =  AND seclink = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[07-Jun-2024 11:42:55 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM learner_docs WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[07-Jun-2024 11:42:55 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[07-Jun-2024 11:47:03 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND seclink =' at line 1 SELECT COUNT(*) FROM esign_details WHERE docID =  AND seclink = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[07-Jun-2024 11:47:03 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM learner_docs WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[07-Jun-2024 11:47:03 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/qrt/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[07-Jun-2024 15:02:57 UTC] PHP Fatal error:  Uncaught Error: Cannot use object of type stdClass as array in /home/magn8co/public_html/b2w/esign/index.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/magn8co/public_html/b2w/esign/index.php on line 23
+[07-Jun-2024 15:03:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_eoi_header_top() in /home/magn8co/public_html/b2w/esign/index.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/magn8co/public_html/b2w/esign/index.php on line 28
+[07-Jun-2024 15:04:23 UTC] PHP Fatal error:  Cannot redeclare site_url() (previously declared in /home/magn8co/public_html/b2w/inc/functions.php:7) in /home/magn8co/public_html/b2w/inc/functions.php on line 7
+[07-Jun-2024 15:05:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_eoi_header_top() in /home/magn8co/public_html/b2w/esign/index.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/magn8co/public_html/b2w/esign/index.php on line 28
+[07-Jun-2024 15:06:36 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[07-Jun-2024 15:06:36 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[07-Jun-2024 15:06:48 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[07-Jun-2024 15:06:48 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[07-Jun-2024 15:16:11 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[07-Jun-2024 15:16:11 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:02:47 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:05:19 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:05:19 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:05:28 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:05:28 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:05:28 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:05:28 UTC] PHP Warning:  include(../fpdi/autoload.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 99
+[10-Jun-2024 11:05:28 UTC] PHP Warning:  include(): Failed opening '../fpdi/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 99
+[10-Jun-2024 11:05:28 UTC] PHP Warning:  fopen(../uploaded_docs/_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:05:28 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(106): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(81): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(361): GeneratePDF->generate(Array, NULL)
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 11:07:26 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:07:26 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:09:28 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:09:28 UTC] PHP Warning:  include(../fpdi/autoload.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 99
+[10-Jun-2024 11:09:28 UTC] PHP Warning:  include(): Failed opening '../fpdi/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 99
+[10-Jun-2024 11:09:28 UTC] PHP Warning:  fopen(../uploaded_docs/_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:09:28 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(106): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(81): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(361): GeneratePDF->generate(Array, NULL)
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 11:09:37 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:09:37 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:16:54 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:16:54 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:17:01 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:17:01 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:17:01 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 74
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 75
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Undefined index: cid in /home/magn8co/public_html/b2w/inc/functions.php on line 180
+[10-Jun-2024 11:17:01 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/b2w/inc/functions.php on line 194
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Undefined offset: 0 in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 79
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 181
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 181
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 182
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 183
+[10-Jun-2024 11:17:01 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 206
+[10-Jun-2024 11:17:01 UTC] PHP Warning:  include(../fpdi/autoload.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 114
+[10-Jun-2024 11:17:01 UTC] PHP Warning:  include(): Failed opening '../fpdi/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 114
+[10-Jun-2024 11:17:01 UTC] PHP Warning:  fopen(../uploaded_docs/_Signed_Learner_Certificate.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:17:01 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/b2w/esign/esignCertificate.php(121): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/b2w/esign/esignCertificate.php(96): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esignCertificate.php(209): GeneratePDF->generate(Array, NULL)
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 11:25:33 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:25:33 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:25:48 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:25:48 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:25:48 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:25:48 UTC] PHP Fatal error:  Constant expression contains invalid operations in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 99
+[10-Jun-2024 11:29:01 UTC] PHP Parse error:  syntax error, unexpected '$directory' (T_VARIABLE), expecting function (T_FUNCTION) or const (T_CONST) in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 99
+[10-Jun-2024 11:29:57 UTC] PHP Notice:  Undefined variable: cid in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 80
+[10-Jun-2024 11:29:57 UTC] PHP Notice:  Undefined variable: newFolder in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 104
+[10-Jun-2024 11:29:57 UTC] PHP Notice:  Undefined variable: fileName in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 105
+[10-Jun-2024 11:29:58 UTC] PHP Warning:  include(../fpdi/autoload.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 130
+[10-Jun-2024 11:29:58 UTC] PHP Warning:  include(): Failed opening '../fpdi/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 130
+[10-Jun-2024 11:29:58 UTC] PHP Notice:  Undefined variable: newFolder in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 133
+[10-Jun-2024 11:29:58 UTC] PHP Warning:  fopen(69): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:29:58 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('69')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('69')
+#3 /home/magn8co/public_html/b2w/esign/esignCertificate.php(137): setasign\Fpdi\Fpdi->setSourceFile('69')
+#4 /home/magn8co/public_html/b2w/esign/esignCertificate.php(112): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esignCertificate.php(221): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 11:30:33 UTC] PHP Parse error:  syntax error, unexpected 'global' (T_GLOBAL), expecting function (T_FUNCTION) or const (T_CONST) in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 99
+[10-Jun-2024 11:31:02 UTC] PHP Notice:  Undefined variable: cid in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 80
+[10-Jun-2024 11:31:02 UTC] PHP Notice:  Undefined variable: fileName in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 106
+[10-Jun-2024 11:31:02 UTC] PHP Warning:  include(../fpdi/autoload.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 131
+[10-Jun-2024 11:31:02 UTC] PHP Warning:  include(): Failed opening '../fpdi/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 131
+[10-Jun-2024 11:31:02 UTC] PHP Notice:  Undefined variable: newFolder in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 134
+[10-Jun-2024 11:31:02 UTC] PHP Warning:  fopen(69): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:31:02 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('69')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('69')
+#3 /home/magn8co/public_html/b2w/esign/esignCertificate.php(138): setasign\Fpdi\Fpdi->setSourceFile('69')
+#4 /home/magn8co/public_html/b2w/esign/esignCertificate.php(113): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esignCertificate.php(222): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 11:31:54 UTC] PHP Notice:  Undefined variable: cid in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 80
+[10-Jun-2024 11:31:54 UTC] PHP Warning:  include(../fpdi/autoload.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 133
+[10-Jun-2024 11:31:54 UTC] PHP Warning:  include(): Failed opening '../fpdi/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 133
+[10-Jun-2024 11:31:54 UTC] PHP Warning:  fopen(../portal/exit_reviews/69__Signed_Exit_Review.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:31:54 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../portal/exit_...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../portal/exit_...')
+#3 /home/magn8co/public_html/b2w/esign/esignCertificate.php(140): setasign\Fpdi\Fpdi->setSourceFile('../portal/exit_...')
+#4 /home/magn8co/public_html/b2w/esign/esignCertificate.php(114): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esignCertificate.php(224): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 11:33:19 UTC] PHP Warning:  include(../fpdi/autoload.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 133
+[10-Jun-2024 11:33:19 UTC] PHP Warning:  include(): Failed opening '../fpdi/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/esign/esignCertificate.php on line 133
+[10-Jun-2024 11:33:19 UTC] PHP Warning:  fopen(../portal/exit_reviews/69_4_Signed_Exit_Review.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:33:19 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../portal/exit_...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../portal/exit_...')
+#3 /home/magn8co/public_html/b2w/esign/esignCertificate.php(140): setasign\Fpdi\Fpdi->setSourceFile('../portal/exit_...')
+#4 /home/magn8co/public_html/b2w/esign/esignCertificate.php(114): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esignCertificate.php(224): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 11:35:57 UTC] PHP Warning:  fopen(../portal/exit_reviews/69_4_Signed_Exit_Review.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:35:57 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../portal/exit_...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../portal/exit_...')
+#3 /home/magn8co/public_html/b2w/esign/esignCertificate.php(140): setasign\Fpdi\Fpdi->setSourceFile('../portal/exit_...')
+#4 /home/magn8co/public_html/b2w/esign/esignCertificate.php(114): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esignCertificate.php(224): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 11:38:20 UTC] PHP Warning:  copy(69../portal/exit_reviews/69_4_Signed_Exit_Review.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/mikehaertl/php-pdftk/src/Pdf.php on line 603
+[10-Jun-2024 11:38:20 UTC] PHP Warning:  fopen(../portal/exit_reviews/69_4_Signed_Exit_Review.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:38:20 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../portal/exit_...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../portal/exit_...')
+#3 /home/magn8co/public_html/b2w/esign/esignCertificate.php(140): setasign\Fpdi\Fpdi->setSourceFile('../portal/exit_...')
+#4 /home/magn8co/public_html/b2w/esign/esignCertificate.php(114): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esignCertificate.php(224): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 11:45:35 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:45:35 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:45:35 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:48:21 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:48:21 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:48:31 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:48:31 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:48:40 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:48:40 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:48:40 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:48:41 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:48:41 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:48:41 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:49:57 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:49:57 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:50:02 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:50:02 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:50:08 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:50:08 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:50:08 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:50:08 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:50:08 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:50:08 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:51:56 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:51:56 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:51:59 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:51:59 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:52:05 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:52:05 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 11:52:05 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 11:52:05 UTC] PHP Warning:  fopen(../uploaded_docs/69_Signed_Learner_Paperwork.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 11:52:05 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../uploaded_doc...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../uploaded_doc...')
+#3 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(117): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(92): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(391): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 12:02:07 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:02:08 UTC] PHP Warning:  fopen(69_4_Signed_Exit_Review.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 12:02:08 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('69_4_Signed_Exi...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('69_4_Signed_Exi...')
+#3 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(131): setasign\Fpdi\Fpdi->setSourceFile('69_4_Signed_Exi...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(106): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(405): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 12:08:08 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:08:08 UTC] PHP Warning:  fopen(142_69_exit_review.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 12:08:08 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('142_69_exit_rev...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('142_69_exit_rev...')
+#3 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(130): setasign\Fpdi\Fpdi->setSourceFile('142_69_exit_rev...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(105): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(404): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 12:09:21 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:09:21 UTC] PHP Warning:  fopen(142_69_exit_review.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 12:09:21 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('142_69_exit_rev...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('142_69_exit_rev...')
+#3 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(132): setasign\Fpdi\Fpdi->setSourceFile('142_69_exit_rev...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(107): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(406): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 12:11:48 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:11:48 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:11:48 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:11:48 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:12:00 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:12:00 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:12:05 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:12:05 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:12:16 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:12:16 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:12:16 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:12:17 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:12:17 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:12:17 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:14:35 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:14:35 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:14:40 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:14:40 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:14:46 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:14:46 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 12:14:46 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:14:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:102) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 412
+[10-Jun-2024 12:16:20 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:16:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:104) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 414
+[10-Jun-2024 12:19:40 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:19:40 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:104) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 414
+[10-Jun-2024 12:20:36 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:20:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:135) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 414
+[10-Jun-2024 12:39:16 UTC] PHP Warning:  42S02, 1146, Table 'magn8co_b2wlive.onboarding_previous_postcodes' doesn't exist SELECT * FROM onboarding_previous_postcodes WHERE leadID = '69' ORDER BY ID ASC in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 12:39:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:135) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 414
+[10-Jun-2024 12:53:01 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 385
+[10-Jun-2024 12:53:01 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #218, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #218, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(390): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(323): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(426): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 12:59:40 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 385
+[10-Jun-2024 12:59:40 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #172, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #172, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(390): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(323): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(426): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:00:10 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 385
+[10-Jun-2024 13:00:10 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #158, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #158, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(390): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(323): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(426): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:01:09 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 385
+[10-Jun-2024 13:01:09 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #158, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #158, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(390): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(324): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(426): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:02:03 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 384
+[10-Jun-2024 13:02:03 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #158, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #158, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(389): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(323): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(425): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:03:45 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 384
+[10-Jun-2024 13:03:45 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #158, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #158, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(389): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(323): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(425): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:05:44 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 384
+[10-Jun-2024 13:05:44 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #158, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #158, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(389): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(323): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(425): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:09:22 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 383
+[10-Jun-2024 13:09:22 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #158, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #158, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(388): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(322): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(424): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:10:44 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 385
+[10-Jun-2024 13:10:44 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #158, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #158, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(390): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(324): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(426): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:12:57 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 379
+[10-Jun-2024 13:12:57 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #158, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #158, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(384): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(318): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(420): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:18:09 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 381
+[10-Jun-2024 13:18:09 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #158, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #158, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(386): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(320): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(422): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:22:38 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:22:38 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:22:47 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:22:47 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:22:47 UTC] PHP Fatal error:  Uncaught Error: Class 'Pdf' not found in /home/magn8co/public_html/b2w/esign/esign-paperwork.php:23
+Stack trace:
+#0 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(136): GeneratePDF->generate(Array, NULL)
+#1 {main}
+  thrown in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 23
+[10-Jun-2024 13:23:58 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:23:58 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:24:07 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:24:07 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:24:07 UTC] PHP Warning:  fopen(142_69_exit_review.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[10-Jun-2024 13:24:07 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('142_69_exit_rev...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('142_69_exit_rev...')
+#3 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(62): setasign\Fpdi\Fpdi->setSourceFile('142_69_exit_rev...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(36): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(138): GeneratePDF->generate(Array, NULL)
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[10-Jun-2024 13:25:03 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:25:03 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:25:12 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:25:12 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:25:12 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 115
+[10-Jun-2024 13:25:12 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #83, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #83, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(120): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(54): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(156): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:31:55 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:31:55 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:32:00 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:32:00 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:32:01 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 115
+[10-Jun-2024 13:32:01 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #83, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #83, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(120): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(54): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(156): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:34:20 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 115
+[10-Jun-2024 13:34:20 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Unexpected end of stream in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1403): FPDF->Error('Unexpected end ...')
+#1 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1267): FPDF->_readstream(Resource id #83, 8)
+#2 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(1259): FPDF->_parsepngstream(Resource id #83, './files/sig/tes...')
+#3 /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php(885): FPDF->_parsepng('./files/sig/tes...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(120): FPDF->Image('./files/sig/tes...', 38.8, 269.5, NAN, 9.525)
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(54): GeneratePDF->writeSignatures()
+#6 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(156): GeneratePDF->generate(Array, '69')
+#7 {main}
+  thrown in /home/magn8co/public_html/b2w/portal/vendor/setasign/fpdf/fpdf.php on line 271
+[10-Jun-2024 13:37:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:42) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 161
+[10-Jun-2024 13:38:40 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 13:38:40 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:38:40 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:42:51 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:42:51 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:42:52 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:42:52 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:43:03 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:43:03 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:43:04 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[10-Jun-2024 13:43:04 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[10-Jun-2024 13:43:04 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:11:01 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[11-Jun-2024 09:11:07 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[11-Jun-2024 09:16:25 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[11-Jun-2024 09:16:25 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:16:25 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:22:01 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:22:01 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:22:08 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:22:08 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:22:08 UTC] PHP Warning:  include(load.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 2
+[11-Jun-2024 09:22:08 UTC] PHP Warning:  include(): Failed opening 'load.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 2
+[11-Jun-2024 09:22:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_row() on null in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 7
+[11-Jun-2024 09:23:12 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM accounts WHERE ID = ; in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[11-Jun-2024 09:23:12 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM accounts WHERE ID = ; in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[11-Jun-2024 09:23:12 UTC] PHP Fatal error:  Uncaught TypeError: Argument 1 passed to ezsql\Database\ez_pdo::escape() must be of the type string, null given, called in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('cohort_timeshee...', Array, 'INSERT')
+#2 /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php(31): ezsql\ezQuery->insert('cohort_timeshee...', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[11-Jun-2024 09:26:27 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/2_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[11-Jun-2024 09:26:27 UTC] PHP Fatal error:  Uncaught setasign\Fpdi\PdfParser\PdfParserException: Unable to find PDF file header. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/PdfParser.php:130
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/PdfParser.php(171): setasign\Fpdi\PdfParser\PdfParser->resolveFileHeader()
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfReader/PdfReader.php(84): setasign\Fpdi\PdfParser\PdfParser->getPdfVersion()
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(217): setasign\Fpdi\PdfReader\PdfReader->getPdfVersion()
+#3 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(81): setasign\Fpdi\Fpdi->setSourceFile('../uploaded_doc...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(55): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(157): GeneratePDF->generate(Array, NULL)
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/PdfParser.php on line 130
+[11-Jun-2024 09:36:02 UTC] PHP Warning:  fopen(../portal/timesheets/2_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 42
+[11-Jun-2024 09:36:02 UTC] PHP Fatal error:  Uncaught InvalidArgumentException: No stream given. in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php:104
+Stack trace:
+#0 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php(43): setasign\Fpdi\PdfParser\StreamReader->__construct(false, true)
+#1 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(174): setasign\Fpdi\PdfParser\StreamReader::createByFile('../portal/times...')
+#2 /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/FpdiTrait.php(213): setasign\Fpdi\Fpdi->getPdfReaderId('../portal/times...')
+#3 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(96): setasign\Fpdi\Fpdi->setSourceFile('../portal/times...')
+#4 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(70): GeneratePDF->writeSignatures()
+#5 /home/magn8co/public_html/b2w/esign/esign-paperwork.php(163): GeneratePDF->generate(Array, '69')
+#6 {main}
+  thrown in /home/magn8co/public_html/b2w/vendor/setasign/fpdi/src/PdfParser/StreamReader.php on line 104
+[11-Jun-2024 09:40:15 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:40:15 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:40:21 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:40:21 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:40:22 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[11-Jun-2024 09:40:23 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[11-Jun-2024 09:40:23 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:40:23 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:43:12 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:43:12 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:43:19 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:43:19 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:43:19 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[11-Jun-2024 09:43:20 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[11-Jun-2024 09:43:20 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:43:20 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:44:20 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:44:20 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:44:26 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:44:26 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:44:26 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[11-Jun-2024 09:44:27 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[11-Jun-2024 09:44:27 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:44:27 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:45:02 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:45:02 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:45:09 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:45:09 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:45:09 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[11-Jun-2024 09:45:10 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[11-Jun-2024 09:45:10 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[11-Jun-2024 09:45:10 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:31:55 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:31:55 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:32:04 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:32:04 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:32:04 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:32:05 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 10:32:05 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:32:05 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:34:01 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:34:01 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:34:12 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:34:12 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:34:12 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:34:13 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 131
+[12-Jun-2024 10:34:13 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 10:34:13 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:34:13 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:35:55 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:35:55 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:36:03 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:36:03 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:36:03 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:36:04 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 131
+[12-Jun-2024 10:36:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:150) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 187
+[12-Jun-2024 10:36:36 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:36:36 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:36:41 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:36:41 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:36:41 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:36:41 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 131
+[12-Jun-2024 10:36:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:150) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 187
+[12-Jun-2024 10:39:58 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:39:58 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:40:05 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:40:05 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:40:06 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:40:06 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 131
+[12-Jun-2024 10:40:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:150) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 187
+[12-Jun-2024 10:41:32 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:41:32 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:41:37 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:41:37 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:41:38 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:41:38 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 131
+[12-Jun-2024 10:41:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:150) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 187
+[12-Jun-2024 10:44:34 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:44:34 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:44:41 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:44:41 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:44:41 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:44:41 UTC] PHP Warning:  Division by zero in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 131
+[12-Jun-2024 10:44:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:150) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 187
+[12-Jun-2024 10:45:46 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:45:46 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:45:51 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:45:51 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:45:52 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:45:52 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 10:45:52 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:45:52 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:49:09 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:49:09 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:49:17 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:49:17 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:49:18 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:49:18 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 10:49:18 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:49:18 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:52:27 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:52:27 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:52:34 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:52:34 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:52:34 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:52:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:162) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 188
+[12-Jun-2024 10:55:39 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:55:39 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:55:44 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:55:44 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:55:44 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:55:44 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:162) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 188
+[12-Jun-2024 10:58:12 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:58:12 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:58:19 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:58:19 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 10:58:20 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 10:58:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/esign-paperwork.php:162) in /home/magn8co/public_html/b2w/esign/esign-paperwork.php on line 188
+[12-Jun-2024 11:07:00 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:07:00 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:07:07 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:07:07 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:07:08 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 11:07:08 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 11:07:08 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:07:08 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:12:47 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:12:47 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:13:00 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:13:00 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:13:00 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 11:13:00 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:13:00 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:17:10 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:17:10 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:17:21 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:17:21 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:17:22 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 11:17:22 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:17:22 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:21:03 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:21:03 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:21:11 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:21:11 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:21:11 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 11:21:11 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:21:11 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:24:37 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:24:37 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:24:43 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:24:43 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:24:43 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 294
+[12-Jun-2024 11:24:44 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 11:24:44 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:24:44 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:25:26 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:25:26 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:26:19 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:26:19 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:26:28 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:26:28 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:26:29 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 11:26:29 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:26:29 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:29:27 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:29:27 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:31:41 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:31:41 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:31:48 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:31:48 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:31:48 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 296
+[12-Jun-2024 11:31:49 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 11:31:49 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:31:49 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:34:00 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:34:00 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:34:06 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:34:06 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:34:06 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 296
+[12-Jun-2024 11:34:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php:298) in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 420
+[12-Jun-2024 11:36:12 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:36:12 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:36:17 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:36:17 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:36:17 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 296
+[12-Jun-2024 11:36:18 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php:298) in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 420
+[12-Jun-2024 11:37:00 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:37:00 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:37:05 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:37:05 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:37:05 UTC] PHP Warning:  file_put_contents(/home/magn8co/public_html/b2w/timesheets/142_69_timesheet.pdf): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 297
+[12-Jun-2024 11:37:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php:296) in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 420
+[12-Jun-2024 11:37:32 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:37:32 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:37:37 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:37:37 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:37:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php:296) in /home/magn8co/public_html/b2w/esign/regenerate-timesheet.php on line 420
+[12-Jun-2024 11:38:27 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:38:27 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:39:18 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:39:18 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:39:26 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:39:26 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:39:27 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 11:39:27 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:39:27 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:45:15 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:45:15 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:45:22 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:45:22 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:45:23 UTC] PHP Warning:  42000, 1064, You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 SELECT * FROM leads WHERE ID = in /home/magn8co/public_html/b2w/vendor/ezsql/ezsql/lib/ezsqlModel.php on line 225
+[12-Jun-2024 11:45:23 UTC] PHP Warning:  include(inc/footer-text.php): failed to open stream: No such file or directory in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5
+[12-Jun-2024 11:45:23 UTC] PHP Warning:  include(): Failed opening 'inc/footer-text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/magn8co/public_html/b2w/templates/global/footer.php on line 5

@@ -1,0 +1,62 @@
+=== DATABASE OPERATIONS LOG ===
+Timestamp: 2025-07-15 11:37:59
+Learner ID: 11784
+
+✓ Updated leads table: Nikki Clamp updated 1 record in 'leads'.
+✓ Status updated from 'New Application' to 'Application Form Completed': Nikki Clamp updated 1 record in 'leads'.
+✓ Inserted onboarding_contact_details: Nikki Clamp inserted a new record into 'onboarding_contact_details' with an ID of '1045'.
+✓ Inserted onboarding_address: Nikki Clamp inserted a new record into 'onboarding_address' with an ID of '980'.
+✓ Inserted onboarding_emergency_contact: Nikki Clamp inserted a new record into 'onboarding_emergency_contact' with an ID of '765'.
+✓ Inserted onboarding_prior_attainments: Nikki Clamp inserted a new record into 'onboarding_prior_attainments' with an ID of '879'.
+✓ Inserted onboarding_lldd_health: Nikki Clamp inserted a new record into 'onboarding_lldd_health' with an ID of '883'.
+✓ Inserted onboarding_criminal_convictions: Nikki Clamp inserted a new record into 'onboarding_criminal_convictions' with an ID of '861'.
+✓ Inserted onboarding_residence_eligibility: Nikki Clamp inserted a new record into 'onboarding_residence_eligibility' with an ID of '863'.
+✓ Inserted onboarding_equal_opportunities: Nikki Clamp inserted a new record into 'onboarding_equal_opportunities' with an ID of '878'.
+✓ Inserted onboarding_personal_goals: Nikki Clamp inserted a new record into 'onboarding_personal_goals' with an ID of '765'.
+✓ Cleared existing health problems for learner 11784
+✓ Inserted health problem 6: Nikki Clamp inserted a new record into 'onboarding_health_problems' with an ID of '257'.
+
+=== FORM DATA SUMMARY ===
+title: 4
+other_title: 
+first_name: Nikki
+middle_name: 
+last_name: Clamp
+date_of_birth: 13/11/1979
+email: nikkiclamp@sky.com
+legal_sex: Female
+phone_number: 07368417763
+ni_number: JS271627D
+address: 22
+postal_code: CV3 1QL 
+next_of_kin_first_name: Sheryl
+next_of_kin_last_name: Walker
+relationship: 1
+next_of_kin_contact: 07615256637
+highest_education: 9
+ict_qualification: Level 2+
+maths_qualification: Level 2+
+english_qualification: Level 2+
+learning_programme: No
+existing_qualifications: So many
+ehcp: No
+convictions: No
+local_authority: No
+benefits: No
+residency_status: UK national
+household_status: Withhold information
+ethnicity: 31
+why_apprenticeship: I have no money
+health_condition: 1
+health_problems: 6
+health_most_impact: 
+support_needed: a nice car
+job_role: Sports Coach
+role_type: Existing role
+start_date: 20/02/2025
+contracted_hours: 40
+identification_form: Passport
+contact_preference: Yes
+
+=== END OF DATABASE OPERATIONS ===
+✓ Welcome email sent successfully to learner 11784

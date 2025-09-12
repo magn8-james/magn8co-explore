@@ -1,0 +1,13 @@
+<?php
+include '../load_api.php'; 
+error_reporting(E_ALL);
+ini_set("display_errors", 1);
+$leads = $scdb->get_results("SELECT * FROM migration_main_data ORDER BY ID ASC");
+foreach($leads as $lead){
+
+		$lastID = $scdb->get_results("SELECT * FROM leads WHERE legacyID = '".$lead->legacyID."'", ARRAY_A)[0];
+		$updated = $scdb->query("UPDATE migration_main_data SET leadID = '".$lastID['ID']."' WHERE ID = '".$lead->ID."'");
+
+
+}
+?>

@@ -1,0 +1,69 @@
+=== DATABASE OPERATIONS LOG ===
+Timestamp: 2025-07-02 11:55:49
+Learner ID: 11778
+
+✓ Updated leads table: Jon Prendergast updated 1 record in 'leads'.
+✓ Inserted onboarding_contact_details: Jon Prendergast inserted a new record into 'onboarding_contact_details' with an ID of '1039'.
+✓ Inserted onboarding_address: Jon Prendergast inserted a new record into 'onboarding_address' with an ID of '974'.
+✓ Inserted onboarding_emergency_contact: Jon Prendergast inserted a new record into 'onboarding_emergency_contact' with an ID of '763'.
+✓ Inserted onboarding_prior_attainments: Jon Prendergast inserted a new record into 'onboarding_prior_attainments' with an ID of '877'.
+✓ Inserted onboarding_lldd_health: Jon Prendergast inserted a new record into 'onboarding_lldd_health' with an ID of '878'.
+✓ Inserted onboarding_criminal_convictions: Jon Prendergast inserted a new record into 'onboarding_criminal_convictions' with an ID of '859'.
+✓ Inserted onboarding_residence_eligibility: Jon Prendergast inserted a new record into 'onboarding_residence_eligibility' with an ID of '861'.
+✓ Inserted onboarding_equal_opportunities: Jon Prendergast inserted a new record into 'onboarding_equal_opportunities' with an ID of '876'.
+✓ Inserted onboarding_personal_goals: Jon Prendergast inserted a new record into 'onboarding_personal_goals' with an ID of '763'.
+✓ Cleared existing health problems for learner 11778
+✓ Inserted health problem 4: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '169'.
+✓ Inserted health problem 5: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '170'.
+✓ Inserted health problem 6: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '171'.
+✓ Inserted health problem 7: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '172'.
+✓ Inserted health problem 8: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '173'.
+✓ Set health problem 4 as primary: Jon Prendergast updated 1 record in 'onboarding_health_problems'.
+✓ File uploaded successfully: /learner_docs/0JPXq0x79dfO3DQW_4_Venice.jpg
+✓ Inserted learner_docs record: Jon Prendergast inserted a new record into 'learner_docs' with an ID of '160'.
+
+=== FORM DATA SUMMARY ===
+title: 1
+other_title: 
+first_name: Luke
+middle_name: james
+last_name: Carty
+date_of_birth: 05/06/1998
+email: lukecarty161@gmail.com
+legal_sex: Male
+phone_number: 07501202915
+ni_number: QQ123456C
+address: 26 coppice view
+postal_code: BD10 8UF
+next_of_kin_first_name: test
+next_of_kin_last_name: test
+relationship: 12
+next_of_kin_contact: 03748347898943
+highest_education: 8
+ict_qualification: Level 2+
+maths_qualification: Level 2+
+english_qualification: Level 2+
+learning_programme: Yes
+existing_qualifications: test quals
+ehcp: Yes
+convictions: Yes
+local_authority: Yes
+benefits: Yes
+residency_status: Irish national
+household_status: No employment no children
+ethnicity: 37
+why_apprenticeship: testing
+health_condition: 1
+health_problems: 4, 5, 6, 7, 8
+health_most_impact: 4
+support_needed: testing
+job_role: testing
+role_type: New role
+start_date: 07/04/2025
+contracted_hours: 22
+identification_form: Passport
+contact_preference: Yes
+uploaded_file: /learner_docs/0JPXq0x79dfO3DQW_4_Venice.jpg
+
+=== END OF DATABASE OPERATIONS ===
+✓ Welcome email sent successfully to learner 11778

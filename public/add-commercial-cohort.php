@@ -1,0 +1,363 @@
+<?php
+//error_reporting(E_ALL);
+//ini_set("display_errors", 1);
+include 'load.php';
+session_start();
+$ccid = isset($_GET['ccid']) ? $_GET['ccid'] : $_SESSION['ccid'];
+$cc = getComCourse($ccid);
+$aimCnt = $scdb->get_var("SELECT COUNT(*) FROM commercial_course_aims WHERE courseID = '".$ccid."'");
+
+
+if ($_SERVER['REQUEST_METHOD'] == 'POST' && $_POST['add_cohort'] == 'add_cohort') {
+	
+	$empID = isset($_POST['empID']) ? $_POST['empID'] : 0;
+	$jcID = isset($_POST['jcID']) ? $_POST['jcID'] : 0;
+    $inserted = $scdb->insert('commercial_course_cohorts', ['courseID' => $ccid, 'capacity' => $_POST['capacity'], 'cohortNumber' => $_POST['cohortNumber'], 'online' => $_POST['courseDelivery'], 'empID' => $empID, 'jcID' => $jcID]);
+    $ch = $scdb->get_results("SELECT * FROM commercial_course_cohorts WHERE courseID = '" . $ccid . "' ORDER BY ID DESC", ARRAY_A)[0];
+	
+    for ($i = 1; $i <= $aimCnt; $i++) {
+        if ($_POST['postcode_' . $i] == 98 || $_POST['postcode_' . $i] == 99) {
+            $po = $_POST['other_postcode_' . $i];
+        } else {
+            $po = '';
+        }
+
+        $inserted = $scdb->insert('commercial_cohort_aims', ['cohortID' => $ch['ID'], 'aimID' => $_POST['aimID_' . $i], 'tutorID' => $_POST['tutor_' . $i], 'supportTutorID' => $_POST['supportTutor_' . $i], 'plh' => $_POST['plh_' . $i], 'deliveryPostcode' => $_POST['postcode_' . $i], 'postcodeOther' => $po, 'start_date' => $_POST['startDate_' . $i], 'end_date' => $_POST['endDate_' . $i]]);
+		
+		//var_dump($inserted);
+    }
+    header('Location: view-commercial-course.php?ccid=' . $ccid);
+}
+get_header_top(); ?>
+<!-- INSERT PAGE DEPENDANT HEAD FILES -->
+<link href="dist/css/pages/dashboard1.css" rel="stylesheet">
+<link href="assets/node_modules/morrisjs/morris.css" rel="stylesheet">
+<link href="assets/node_modules/toast-master/css/jquery.toast.css" rel="stylesheet">
+<body class="horizontal-nav skin-megna fixed-layout">
+<script src="assets/node_modules/jquery/jquery-3.2.1.min.js"></script>
+<link href="https://services.postcodeanywhere.co.uk/css/address-3.40.min.css" rel="stylesheet" type="text/css"/>
+<script src="https://services.postcodeanywhere.co.uk/js/address-3.40.min.js" type="text/javascript"></script>
+
+<!-- END OF PAGE HEAD FILES -->
+<?php get_header_end(); ?>
+<div class="preloader">
+    <div class="loader">
+        <div class="loader__figure"></div>
+        <p class="loader__label">Add a Cohort</p>
+    </div>
+</div>
+
+<div id="main-wrapper">
+    <?php
+    get_topbar();
+    get_leftbar();
+    ?>
+    <div class="page-wrapper">
+        <div class="container-fluid">
+            <div class="row page-titles">
+                <!--- BREADCUMBS --->
+                <div class="col-md-5 align-self-center">
+                    <h2 class="text-themecolor w600"><?php echo $cc['courseName']; ?></h2>
+                </div>
+                <div class="col-md-7 align-self-center text-right">
+                    <div class="d-flex justify-content-end align-items-center">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.php">Home</a></li>
+                            <li class="breadcrumb-item"><a href="commercial-courses.php">All Courses</a></li>
+							<li class="breadcrumb-item"><a href="view-commercial-course.php?ccid=<?php echo $ccid;?>">View Courses</a></li>
+                            <li class="breadcrumb-item active">Add a Cohort</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <form class="form-horizontal p-t-20" method="post">
+                <!--- PAGE CONTENT --->
+                <div class="row">
+                    <div class="col-12 col-md-8">
+                        <div class="card">
+                            <div class="card-body">
+                                <h4 class="card-title section_title">Add a Cohort</h4>
+
+                                <div class="form-group row">
+                                    <div class="col-sm-6">
+                                        <label for="first_name" class="control-label">Course Capacity *</label>
+                                        <div class="input-group">
+                                            <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-arrow-up"></i></span></div>
+                                            <input type="text" name="capacity" class="form-control" id="capacity" placeholder="Maximum No. of Learners" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label for="first_name" class="control-label">Cohort Number *</label>
+                                        <div class="input-group">
+                                            <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-hashtag"></i></span></div>
+                                            <input type="text" name="cohortNumber" class="form-control" id="capacity" placeholder="Cohort Number" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+								<div class="form-group row">
+                                    <div class="col-sm-6">
+                                        <label for="first_name" class="control-label">Course Delivery *</label>
+                                        <div class="input-group">
+                                            <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-star"></i></span></div>
+                                            <select name="courseDelivery" id="delivery" class="form-control" required>
+												<option value="">--- please select ---</option>
+												<option value="1">Online Delivery</option>
+												<option value="2">Classroom Delivery</option>
+											</select>
+											<script>
+                                            $("#delivery").change(function() {
+                                                if ($(this).val() == 1) {
+                                                    $(".online").removeClass('hidden');
+                                                } else {
+                                                    $(".online").addClass('hidden');
+                                                }  
+                                            });
+                                            </script>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        &nbsp;
+                                    </div>
+                                </div>
+								
+								<div class="form-group row">
+                                    <div class="col-sm-6">
+                                        <label for="first_name" class="control-label">Related Employer</label>
+                                        <div class="input-group">
+                                            <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-star"></i></span></div>
+                                            <select name="empID" class="form-control">
+												<option value="" selected>--- please select ---</option>
+												<?php
+                                                $employers = $scdb->get_results("SELECT * FROM employers WHERE active = '1'");
+                                                foreach ($employers as $employer) {
+                                                    ?>
+                                                    <option value="<?php echo $employer->ID; ?>"><?php echo $employer->companyName; ?></option>
+                                                <?php } ?>
+											</select>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label for="first_name" class="control-label">Related Job Centre</label>
+                                        <div class="input-group">
+                                            <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-star"></i></span></div>
+                                            <select name="jcID" class="form-control">
+												<option value="" selected>--- please select ---</option>
+												<?php
+                                                $job_centres = $scdb->get_results("SELECT * FROM job_centres WHERE active = '1'");
+                                                foreach ($job_centres as $job_centre) {
+                                                    ?>
+                                                    <option value="<?php echo $job_centre->ID; ?>"><?php echo $job_centre->companyName; ?></option>
+                                                <?php } ?>
+											</select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <?php
+                                if ($aimCnt > 1) {
+                                    ?>
+
+                                    <div class="more_bg">
+                                        This course contains <strong><?php echo $aimCnt; ?></strong> individual Learning Aims. Please add the following details for each Aim to create a new cohort.
+                                    </div>
+
+                                <?php }
+                                $aims = $scdb->get_results("SELECT * FROM commercial_course_aims WHERE courseID = '" . $ccid . "'");
+                                $i = 1;
+                                foreach ($aims as $aim) {
+                                    $ga = $scdb->get_results("SELECT * FROM commercial_aims WHERE ID = '" . $aim->aimID . "'", ARRAY_A)[0];
+                                    ?>
+
+                                    <h4 class="mt-4"><strong><?php echo $ga['aimName']; ?></strong></h4>
+                                    <input type="hidden" value="<?php echo $ga['ID']; ?>" name="aimID_<?php echo $i; ?>">
+                                    <?php 
+                                        if ($i > 1)
+                                        {
+                                    ?>
+                                            <button type="button" class="btn btn-md btn-info" id="autofill_<?php echo $i; ?>">Autofill</button>
+                                    <?php
+                                        }
+                                    ?>
+                                    <div class="form-group row mt-3">
+                                        <div class="col-sm-6">
+                                            <label for="first_name" class="control-label">Start Date *</label>
+                                            <div class="input-group">
+                                                <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-calendar-alt"></i></span></div>
+                                                <input type="date" name="startDate_<?php echo $i ?>" class="form-control" id="startDate" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <label for="first_name" class="control-label">End Date *</label>
+                                            <div class="input-group">
+                                                <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-calendar-alt"></i></span></div>
+                                                <input type="date" name="endDate_<?php echo $i ?>" class="form-control" id="endDate" required>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group row">
+                                        <div class="col-sm-6">
+                                            <label for="first_name" class="control-label">Tutor</label>
+                                            <div class="input-group">
+                                                <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-user"></i></span></div>
+                                                <select name="tutor_<?php echo $i ?>" class="form-control">
+                                                    <option value="" selected>--- please select ---</option>
+                                                    <?php
+                                                    $tuts = $scdb->get_results("SELECT a.* FROM accounts a LEFT JOIN account_roles ar ON a.ID = ar.accountID WHERE ar.roleID = '3'");
+                                                    foreach ($tuts as $tut) {
+                                                        ?>
+                                                        <option value="<?php echo $tut->ID; ?>"><?php echo $tut->firstName . " " . $tut->lastName; ?></option>
+                                                    <?php } ?>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <label for="first_name" class="control-label">Support Tutor</label>
+                                            <div class="input-group">
+                                                <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-crosshairs"></i></span></div>
+                                                <select name="supportTutor_<?php echo $i ?>" class="form-control">
+                                                    <option value="" selected>--- please select ---</option>
+													<?php
+                                                    $sup_tuts = $scdb->get_results("SELECT a.* FROM accounts a LEFT JOIN account_roles ar ON a.ID = ar.accountID WHERE ar.roleID = '4'");
+                                                    foreach ($sup_tuts as $sup) {
+                                                        ?>
+                                                        <option value="<?php echo $sup->ID; ?>"><?php echo $sup->firstName . " " . $sup->lastName; ?></option>
+                                                    <?php } ?>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+								
+									<div class="form-group row">
+                                        <div class="col-sm-6">
+                                            <label for="first_name" class="control-label">Planned Learning Hours</label>
+                                            <div class="input-group">
+                                                <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-user"></i></span></div>
+                                                <input type="number" step="0.01" class="form-control" name="plh_<?php echo $i ?>" placeholder="eg. 21.5" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <label for="first_name" class="control-label">Delivery Postcode *</label>
+                                            <div class="input-group">
+                                                <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-crosshairs"></i></span></div>
+                                                <select name="postcode_<?php echo $i ?>" class="form-control" id="postcode_<?php echo $i ?>">
+                                                    <option value="" selected>--- please select ---</option>
+													<option class="hidden online" value="ZZ99 9ZZ">ZZ99 9ZZ</option>
+                                                    <option value="98">At Learners Workplace</option>
+                                                    <?php
+                                                    $asscs = $scdb->get_results("SELECT * FROM venues WHERE active = '1'");
+                                                    foreach ($asscs as $assc) {
+                                                        ?>
+                                                        <option value="<?php echo $assc->ID; ?>"><?php echo $assc->venueName; ?></option>
+                                                    <?php } ?>
+                                                    <option value="99">Other</option>
+                                                </select>
+                                            </div>
+                                            <script>
+                                                $("#postcode_<?php echo $i?>").change(function () {
+                                                    if ($(this).val() == 98 || $(this).val() == 99) {
+                                                        $("#other_<?php echo $i?>").removeClass('hidden');
+                                                    } else {
+                                                        $("#other_<?php echo $i?>").addClass('hidden');
+                                                    }
+                                                });
+                                            </script>
+                                            <div id="other_<?php echo $i ?>" class="hidden">
+                                                <label for="other_title" class="col-sm-12 mt-3 control-label">Enter Delivery Postcode</label>
+                                                <div class="input-group">
+                                                    <div class="input-group-prepend"><span class="input-group-text"><i class="icon-user"></i></span></div>
+                                                    <input type="text" name="other_postcode_<?php echo $i ?>" class="form-control" id="other_postcode" placeholder="Delivery Postcode">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <script>
+                                        $(document).ready(function() 
+                                        {
+                                            $("#autofill_<?php echo $i; ?>").click(function ()
+                                            {
+                                                var start = $("input[name=startDate_1]").val();
+                                                var end = $("input[name=endDate_1]").val();
+                                                var tut = $("select[name=tutID_1]").val();
+                                                var supTut = $("select[name=supTutID_1]").val();
+                                                var plh = $("input[name=plh_1]").val();
+                                                var postcode = $("input[name=postcode_<?php echo $i; ?>]").val();
+                                                console.log(tut);
+
+                                                $("input[name=startDate_<?php echo $i; ?>]").val(start);
+                                                $("input[name=endDate_<?php echo $i; ?>]").val(end);
+                                                $("select[name=tutID_<?php echo $i; ?>]").val(tut);
+                                                $("select[name=supTutID_<?php echo $i; ?>]").val(supTut);
+                                                $("input[name=plh_<?php echo $i; ?>]").val(plh);
+                                                $("input[name=postcode_<?php echo $i; ?>]").val(postcode);
+                                            });
+                                        });
+                                    </script>
+
+                                    <?php $i++;
+                                } ?>
+
+
+                            </div>
+                        </div>
+
+                        <div class="form-group row mt-4">
+                            <div class="col-sm-9">
+                                <button type="submit" name="add_cohort" value="add_cohort" class="btn btn-info btn-lg waves-effect waves-light">Add Cohort</button>
+                                <a href="view-commercial-course.php?ccid=<?php echo $ccid;?>">
+                                    <button type="button" class="btn btn-secondary btn-lg">Cancel</button>
+                                </a>
+                            </div>
+                        </div>
+            </form>
+        </div>
+        <div class="col-12 col-md-4">
+            <div class="card bg-dark">
+                <div class="card-body">
+                    <h4 class="card-title section_title">Information</h4>
+                    <p>When building a new course for offering, follow the next 3 steps.</p>
+                    <p><strong>STEP 1: </strong> Create Course name and choose Source of funding.</p>
+                    <p><strong>STEP 2: </strong> Choose the Learning Aim(s) - can choose multiple.</p>
+                    <p><strong>STEP 3: </strong> Create a Cohort (can be skipped and added later).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+
+<footer class="footer">
+    <?php include("inc/footer-text.php"); ?>
+</footer>
+<!-- ============================================================== -->
+<!-- End footer -->
+<!-- ============================================================== -->
+</div>
+<!-- ============================================================== -->
+<!-- End Wrapper -->
+<!-- ============================================================== -->
+<!-- ============================================================== -->
+<!-- All Jquery -->
+<!-- ============================================================== -->
+<script src="assets/node_modules/jquery/jquery-3.2.1.min.js"></script>
+<!-- Bootstrap popper Core JavaScript -->
+<script src="assets/node_modules/popper/popper.min.js"></script>
+<script src="assets/node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+<!-- slimscrollbar scrollbar JavaScript -->
+<script src="dist/js/perfect-scrollbar.jquery.min.js"></script>
+<!--Wave Effects -->
+<script src="dist/js/waves.js"></script>
+<!--Menu sidebar -->
+<script src="dist/js/sidebarmenu.js"></script>
+<!--Custom JavaScript -->
+<script src="dist/js/custom.min.js"></script>
+<script src="dist/js/pca.js"></script>
+<!-- ============================================================== -->
+<!-- This page plugins -->
+<!-- ============================================================== -->
+</body>
+
+</html>

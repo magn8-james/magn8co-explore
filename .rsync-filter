@@ -1,0 +1,59 @@
+- /.git/
+- /.github/
+- /.vscode/
+- /.well-known/
+
+- /assets/
++ /assets/images/
+
+- /blank_paperwork2/
+- /canvasAPI/
+- /cgi-bin/
+- /Dev Docs/
+- /dist/css/fonts/
+- /dist/css/pages/
+- /dist/fonts/
+- /dist/js/
+- /dist/scss/
+- /dist/fonts/
+- /esign/esign/
+- /files/
+- /fpdi/
+- /ILR_Downloads/
+
++ /inc/
++ /inc/**
+- /inc/paperwork/
+- /inc/slim/
+
++ /learner/
++ /learner/**
+- /learner/assets/
++ /learner/assets/images/
+- /learner/dist/
++ /learner/dist/css/
+- /learner/learner_work/
+- /learner/vendor/
+
+- /learner_exports/
+- /learnerPortal/
+
+- /portal/assets/
++ /portal/assets/images/
+- /portal/dist/
++ /portal/dist/css/
+- /portal/exit_reviews/
+- /portal/files/
+- /portal/iqa_reports/
+- /portal/startnow/
+- /portal/timesheets/
+- /portal/uploads/
+- /portal/vendor/
+
+- /sendgrid-php/
+- /sounds/
+- /tcpdf/
+- /ticketAttachments/
+- /uploaded_docs/
+- /uploads/
+- /vendor/

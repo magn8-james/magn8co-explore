@@ -1,0 +1,61 @@
+=== DATABASE OPERATIONS LOG ===
+Timestamp: 2025-07-15 10:26:54
+Learner ID: 11782
+
+✓ Updated leads table: Jon Prendergast updated 1 record in 'leads'.
+✓ Updated onboarding_contact_details: Jon Prendergast updated 1 record in 'onboarding_contact_details'.
+✓ Updated onboarding_address: Jon Prendergast updated 1 record in 'onboarding_address'.
+✓ Updated onboarding_emergency_contact: Jon Prendergast updated 1 record in 'onboarding_emergency_contact'.
+✓ Updated onboarding_prior_attainments: Jon Prendergast updated 1 record in 'onboarding_prior_attainments'.
+✓ Updated onboarding_lldd_health: Jon Prendergast updated 1 record in 'onboarding_lldd_health'.
+✓ Updated onboarding_criminal_convictions: Jon Prendergast updated 1 record in 'onboarding_criminal_convictions'.
+✓ Updated onboarding_residence_eligibility: Jon Prendergast updated 1 record in 'onboarding_residence_eligibility'.
+✓ Updated onboarding_equal_opportunities: Jon Prendergast updated 1 record in 'onboarding_equal_opportunities'.
+✓ Updated onboarding_personal_goals: Jon Prendergast updated 1 record in 'onboarding_personal_goals'.
+✓ File uploaded successfully: /learner_docs/K39VwWb1s8MXY2RA_.png
+✓ Inserted learner_docs record: Jon Prendergast inserted a new record into 'learner_docs' with an ID of '163'.
+
+=== FORM DATA SUMMARY ===
+title: 1
+other_title: 
+first_name: test
+middle_name: 
+last_name: test
+date_of_birth: 29/06/2002
+email: muhammad@magn8.co.uk
+legal_sex: Male
+phone_number: 07907868997
+ni_number: ABC12345C
+address: unit 8 
+postal_code: bb2 5al
+next_of_kin_first_name: test
+next_of_kin_last_name: test
+relationship: 1
+next_of_kin_contact: 07907868997
+highest_education: 98
+ict_qualification: No qualification
+maths_qualification: No qualification
+english_qualification: No qualification
+learning_programme: No
+existing_qualifications: test
+ehcp: No
+convictions: No
+local_authority: No
+benefits: No
+residency_status: Right of abode
+household_status: No employment with children
+ethnicity: 47
+why_apprenticeship: test
+health_condition: 9
+health_most_impact: 
+support_needed: test
+job_role: Test
+role_type: Existing role
+start_date: 16/07/2025
+contracted_hours: 1
+identification_form: Driving Licence
+contact_preference: No
+uploaded_file: /learner_docs/K39VwWb1s8MXY2RA_.png
+
+=== END OF DATABASE OPERATIONS ===
+✓ Welcome email sent successfully to learner 11782

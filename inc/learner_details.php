@@ -1,0 +1,1131 @@
+<style>
+    .grid {
+        column-count: 2;
+    }
+
+    .grid-item {
+        margin: 0;
+        display: grid;
+        grid-template-rows: 1fr auto;
+        break-inside: avoid;
+    }
+</style> 
+<?php
+$pages = [];
+$onboardingPages = $scdb->get_results("SELECT * FROM onboardingPages WHERE active = 1;");
+foreach ($onboardingPages as $onboardingPage) {
+    $onboardingPage ? array_push($pages, $onboardingPage->title) : null;
+}
+
+$picsExport = $scdb->get_row("SELECT * FROM pics_export WHERE leadID = '" . $cus['ID'] . "';");
+?>
+<div class="row mt-4">
+    <div class="col-4">
+        <div class="card">
+            <div class="card-body">
+                <div class="d-flex section_title align-items-centre justify-content-md-between mt-0">
+                    <h4 class="card-title mb-0">
+                        <div><i class="fas fa-id-badge mr-3"></i>Learner Details</div>
+                    </h4>
+                    <?php
+                    if ($aul != 17 && $aul != 22) {
+                    ?>
+                        <a href="init-assessment.php?id=<?php echo $cus['ID']; ?>&target=contact-details" title="Edit Learner" class="white"><i class="fas fa-pencil-alt fa-md"></i></a>
+                    <?php
+                    }
+                    ?>
+                </div>
+
+                <?php
+                $asc = $scdb->get_results("SELECT * FROM onboarding_contact_details WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                $add = $scdb->get_results("SELECT * FROM onboarding_address WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                $webLeads = $scdb->get_results("SELECT * FROM leads WHERE ID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                $title = getTitle($asc['titleID']);
+                $oec = $scdb->get_results("SELECT * FROM onboarding_equal_opportunities WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                $eth = $scdb->get_results("SELECT * FROM ilr_ethnicity WHERE code = '" . $oec['ethnicity'] . "'", ARRAY_A)[0];
+                $lldd = $scdb->get_results("SELECT * FROM onboarding_lldd_health WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                $ahps = $scdb->get_results("SELECT * FROM onboarding_health_problems WHERE leadID = '" . $cus['ID'] . "'");
+                ?>
+
+                <hr class="mt-2 mb-0">
+                <div class="row align-items-center py-2">
+                    <div class="col-4">
+                        <strong>Name:</strong>
+                    </div>
+                    <div class="col-8 d-flex justify-content-end">
+                        <?php echo $title['title'] . " " . stripslashes($cus['firstName'] . " " . $cus['lastName']); ?>
+                    </div>
+                </div>
+                <hr class="my-0">
+                <div class="row align-items-center py-2">
+                    <div class="col-4">
+                        <strong>Email:</strong>
+                    </div>
+                    <div class="col-8 d-flex justify-content-end">
+                        <a href="mailto:<?php echo stripslashes($cus['emailAddress']); ?>"><?php echo stripslashes($cus['emailAddress']); ?></a>
+                    </div>
+                </div>
+                <hr class="my-0">
+                <div class="row align-items-center py-2">
+                    <div class="col-4">
+                        <strong>Mobile:</strong>
+                    </div>
+                    <div class="col-8 d-flex justify-content-end">
+                        <?php echo $asc['mobileTel'] ? $asc['mobileTel'] : 'Unknown'; ?>
+                    </div>
+                </div>
+                <hr class="my-0">
+                <div class="row align-items-center py-2">
+                    <div class="col-4">
+                        <strong>DOB:</strong>
+                    </div>
+                    <div class="col-8 d-flex justify-content-end">
+                        <?php echo $asc['dob'] ? date('jS F Y', strtotime($asc['dob'])) : 'Unknown'; ?>
+                    </div>
+                </div>
+                <hr class="my-0">
+                <div class="row align-items-center py-2">
+                    <div class="col-4">
+                        <strong>Gender:</strong>
+                    </div>
+                    <div class="col-8 d-flex justify-content-end">
+                        <?php
+                        if ($asc['gender'] && $asc['gender'] != "") {
+                            echo $asc['gender'] == "M" ? "Male" : "Female";
+                        } else {
+                            echo "Unknown";
+                        }
+                        ?>
+                    </div>
+                </div>
+                <hr class="my-0">
+                <div class="row align-items-center py-2">
+                    <div class="col-4">
+                        <strong>Ethnicity:</strong>
+                    </div>
+                    <div class="col-8 d-flex justify-content-end">
+                        <?php echo $eth['be_display'] ? $eth['be_display'] : "Unknown"; ?>
+                    </div>
+                </div>
+                <hr class="my-0">
+                <div class="row align-items-center py-2">
+                    <div class="col-4">
+                        <strong>Postcode:</strong>
+                    </div>
+                    <div class="col-8 d-flex justify-content-end">
+                        <?php echo $add['postcode'] ? $add['postcode'] : "Unknown"; ?>
+                    </div>
+                </div>
+                <hr class="my-0">
+                <div class="row align-items-center py-2">
+                    <div class="col-4">
+                        <strong>ULN:</strong>
+                    </div>
+                    <div class="col-8 d-flex justify-content-end">
+                        <?php echo $asc['ulNumber'] ? $asc['ulNumber'] : "Unknown"; ?>
+                    </div>
+                </div>
+                <hr class="my-0">
+                <div class="row align-items-center py-2">
+                    <div class="col-4">
+                        <strong>NI Number:</strong>
+                    </div>
+                    <div class="col-8 d-flex justify-content-end">
+                        <?php echo $asc['niNumber'] ? $asc['niNumber'] : "Unknown"; ?>
+                    </div>
+                </div>
+                <hr class="my-0">
+            </div>
+        </div>
+        <?php
+        if ($aul != 22) {
+            $learnerAccount = $scdb->get_row("SELECT * FROM learner_accounts WHERE learnerID = '" . $cus['ID'] . "';");
+            if (is_object($learnerAccount)) {
+        ?>
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex section_title align-items-centre justify-content-md-between mt-0">
+                            <h4 class="card-title mb-0">
+                                <div><i class="fas fa-id-badge mr-3"></i>Reset Password</div>
+                            </h4>
+                        </div>
+                        <?php
+                        if ($passwordResetMessage) {
+                        ?>
+                            <div class="mt-2 p-2 text-center" style="color: #FFFFFF; background-color: #339933; border-radius: 5px;"><strong><?= $passwordResetMessage; ?></strong></div>
+                        <?php
+                        }
+
+                        if ($accountCreatedMessage) {
+                        ?>
+                            <div class="mt-2 p-2 text-center" style="color: #FFFFFF; background-color: #339933; border-radius: 5px;"><strong><?= $accountCreatedMessage; ?></strong></div>
+                        <?php
+                        }
+                        ?>
+                        <form method="post">
+                            <hr class="mt-2 mb-0">
+                            <div class="row align-items-center py-2">
+                                <div class="col-4">
+                                    <strong>New Password:</strong>
+                                </div>
+                                <div class="col-8 d-flex justify-content-end">
+                                    <input type="text" name="newPassword" class="form-control" placeholder="New Password..." required>
+                                </div>
+                            </div>
+                            <hr class="my-0">
+                            <div class="row align-items-center py-2">
+                                <div class="col-4">
+                                    <strong>Reset:</strong>
+                                </div>
+                                <div class="col-8 d-flex justify-content-end">
+                                    <button type="submit" class="btn btn-block btn-success" name="resetPassword" value="resetPassword">Reset Password</button>
+                                </div>
+                            </div>
+                            <hr class="my-0">
+                        </form>
+                    </div>
+                </div>
+            <?php
+            } else {
+            ?>
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex section_title align-items-centre justify-content-md-between mt-0">
+                            <h4 class="card-title mb-0">
+                                <div><i class="fas fa-id-badge mr-3"></i>Create Learner Portal Account</div>
+                            </h4>
+                        </div>
+                        <form method="post">
+                            <hr class="mt-2 mb-0">
+                            <div class="row align-items-center py-2">
+                                <div class="col-4">
+                                    <strong>Create Account:</strong>
+                                </div>
+                                <div class="col-8 d-flex justify-content-end">
+                                    <button type="submit" class="btn btn-block btn-success" name="createLearnerAccount" value="createLearnerAccount">Create Learner Account</button>
+                                </div>
+                            </div>
+                            <hr class="my-0">
+                        </form>
+                    </div>
+                </div>
+        <?php
+            }
+        }
+        ?>
+    </div>
+    <div class="grid col-8">
+        <div class="grid-item">
+            <div class="card">
+                <div class="card-body">
+                    <div class="more_bg mb-2 hidden" id="savedMessage">Successfully saved Learner Options</div>
+                    <div class="d-flex section_title align-items-centre justify-content-md-between mt-0">
+                        <h4 class="card-title mb-0">
+                            <div><i class="fas fa-id-badge mr-3"></i>Learner Options</div>
+                        </h4>
+                    </div>
+                    <hr class="mt-2 mb-0">
+                    <div class="row align-items-center py-2">
+                        <div class="col-4">
+                            <strong>Learner Status:</strong>
+                        </div>
+                        <div class="col-8 d-flex justify-content-end">
+                            <?php
+                            if ($aul == 22) {
+                                $status = $scdb->get_var("SELECT status FROM status WHERE ID = '" . $cus['status'] . "';");
+                                echo $status ? $status : "Unknown";
+                            } else {
+                                $statuses = $scdb->get_results("SELECT * FROM status WHERE active = 1 ORDER BY status ASC");
+                            ?>
+                                <select name="status" class="form-control" id="status">
+                                    <?php
+                                    foreach ($statuses as $stat) {
+                                    ?>
+                                        <option value="<?php echo $stat->ID; ?>" <?= $stat->ID == $cus['status'] ? "selected" : null; ?>><?= $stat->status; ?></option>
+                                    <?php
+                                    }
+                                    ?>
+                                </select>
+                            <?php
+                            }
+                            ?>
+                        </div>
+                    </div>
+                    <hr class="my-0">
+                    <div class="row align-items-center py-2">
+                        <div class="col-4">
+                            <strong>Learner Owner:</strong>
+                        </div>
+                        <div class="col-8 d-flex justify-content-end">
+                            <?php
+                            if ($aul == 22) {
+                                $user = $scdb->get_row("SELECT firstName, lastName FROM admin_users WHERE userID = '" . $cus['resourceID'] . "';");
+                                echo $user ? $user->firstName . " " . $user->lastName : "Unknown";
+                            } else {
+                            ?>
+                                <select name="owner" class="form-control" id="owner">
+                                    <option value="">--- Please Select ---</option>
+                                    <?php
+                                    $allStaff = $scdb->get_results("SELECT * FROM admin_users;");
+                                    foreach ($allStaff as $staff) {
+                                    ?>
+                                        <option value="<?php echo $staff->userID; ?>" <?php echo $staff->userID == $cus['resourceID'] ? "selected" : null; ?>>
+                                            <?php echo $staff->firstName . " " . $staff->lastName; ?>
+                                        </option>
+                                    <?php
+                                    }
+                                    ?>
+                                </select>
+                            <?php
+                            }
+                            ?>
+                        </div>
+                    </div>
+                    <hr class="my-0">
+                    <div class="row align-items-center py-2">
+                        <div class="col-4">
+                            <strong>Employer:</strong>
+                        </div>
+                        <div class="col-8 d-flex justify-content-end">
+                            <?php
+                            if ($aul == 22) {
+                                $employer = $scdb->get_var("SELECT companyName FROM employers WHERE ID = '" . $cus['employerID'] . "';");
+                                echo $employer ? $employer : "Unknown";
+                            } else {
+                            ?>
+                                <select name="employer" class="form-control" id="employer">
+                                    <option value="" selected>--- Please Select ---</option>
+                                    <?php
+                                    $employers = $scdb->get_results("SELECT * FROM employers WHERE active = 1 ORDER BY companyName ASC");
+                                    foreach ($employers as $emp) {
+                                    ?>
+                                        <option value="<?php echo $emp->ID; ?>" <?php if ($emp->ID == $cus['employerID']) { ?>selected<?php } ?>><?php echo $emp->companyName; ?></option>
+                                    <?php
+                                    }
+                                    ?>
+                                </select>
+                            <?php
+                            }
+                            ?>
+                        </div>
+                    </div>
+                    <hr class="my-0">
+                    <?php
+                    if ($aul != 22) {
+                    ?>
+                        <p class="my-2">When first assigning a learner owner, send the learner the welcome letter email via the "Contact Tools" tab.</p>
+                        <button type="submit" class="btn btn-success btn-md" value="update_learner_options" name="update_learner_options" id="update_learner_options">Save Changes</button>
+                    <?php
+                    }
+                    ?>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            $('#update_learner_options').click(function() {
+                $('#update_learner_options').html('Saving...');
+                $('#update_learner_options').attr('disabled', true);
+                console.log("AJAX request succeeded:");
+                $.ajax({
+                    type: 'POST',
+                    url: 'update-learner-options.php',
+                    data: {
+                        learnerID: '<?php echo $cus['ID']; ?>',
+                        status: $('#status').val(),
+                        owner: $('#owner').val(),
+                        employer: $('#employer').val()
+                    },
+                    success: function(response) {
+                        $('#update_learner_options').html('Save Changes');
+                        $('#update_learner_options').attr('disabled', false);
+                        $('#savedMessage').removeClass('hidden');
+                    },
+                    error: function(response) {
+                        console.error(response);
+                        alert("An error occurred. Please try again.");
+                    }
+                });
+            });
+        </script>
+        <?php
+        if (in_array("Residence Eligibility", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div>Residence Eligibility</div>
+                            </h4>
+                        </div>
+                        <?php
+                        $are = $scdb->get_results("SELECT * FROM onboarding_residence_eligibility WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        ?>
+                        <hr class="mt-2 mb-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>British or EEA Citizen:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php echo $are['ukNational'] ? $are['ukNational'] : "Unknown"; ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Nationality:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php echo $are['nationality'] ? $are['nationality'] : "Unknown"; ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>VISA Status:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php echo $cus['visaStatus'] ? $cus['visaStatus'] : "Unknown"; ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Right to work:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php echo $are['RightToWork'] ? $are['RightToWork'] : "Unknown"; ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Emergency Contact", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div><i class="fas fa-id-badge mr-3"></i> Emergency Contact</div>
+                            </h4>
+                        </div>
+
+                        <?php
+                        $ecd = $scdb->get_row("SELECT * FROM onboarding_emergency_contact WHERE leadID = '" . $cus['ID'] . "';");
+                        $relationship = $scdb->get_var("SELECT status FROM relationship_statuses WHERE ID = '" . $ecd->relationship . "';");
+                        ?>
+                        <hr class="mt-2 mb-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Name:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php echo $ecd->firstName ? $ecd->firstName . " " . $ecd->lastName : "Unknown"; ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Mobile:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php echo $ecd->tel ? $ecd->tel : "Unknown"; ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Relationship:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php echo $ecd->relationship ? $relationship : "Unknown"; ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Other Courses", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div>Other Courses</div>
+                            </h4>
+                            <?php
+                            if ($aul != 17) {
+                            ?>
+                                <a href="init-assessment.php?id=<?php echo $cus['ID']; ?>&target=other-courses" title="Edit Learner"
+                                    class="white"><i class="fas fa-pencil-alt fa-md"></i></a>
+                            <?php
+                            }
+                            ?>
+                        </div>
+                        <?php
+                        $aoc = $scdb->get_results("SELECT * FROM onboarding_other_courses WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        if (!$aoc) {
+                            echo "<p class='mt-3'>No details supplied.</p>";
+                        } else {
+                        ?>
+                            <p class="mt-3">
+                                <strong>Are you currently enrolled on a training course / working towards a qualification?</strong>
+                            </p>
+                            <?php
+                            if ($aoc['value'] == 0) {
+                                echo "<p>No</p>";
+                            } else {
+                                echo "<p>Yes</p><p>" . $aoc['details'] . "</p>";
+                            }
+                            ?>
+                        <?php } ?>
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Criminal Convictions", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div><i class="fas fa-id-badge mr-3"></i> Criminal Convictions</div>
+                            </h4>
+                        </div>
+                        <?php
+                        $cc = $scdb->get_results("SELECT * FROM onboarding_criminal_convictions WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        ?>
+                        <hr class="mt-2 mb-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-6">
+                                <strong>Unspent Criminal Convictions:</strong>
+                            </div>
+                            <div class="col-6 d-flex justify-content-end">
+                                <?php
+                                if ($cc['hasConvictions']) {
+                                    echo $cc['hasConvictions'] == 1 ? "Yes" : "No";
+                                } else {
+                                    echo "Unknown";
+                                }
+                                ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Employment", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div>Employment Status</div>
+                            </h4>
+                            <?php
+                            if ($aul != 17) {
+                            ?>
+                                <a href="init-assessment.php?id=<?php echo $cus['ID']; ?>&target=employment" title="Edit Learner"
+                                    class="white"><i class="fas fa-pencil-alt fa-md"></i></a>
+                            <?php
+                            }
+                            ?>
+                        </div>
+                        <?php
+                        $et = $scdb->get_results("SELECT * FROM onboarding_employment WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        $emt = $scdb->get_results("SELECT * FROM ilr_EmpStat WHERE code = '" . $et['employmentCode'] . "'", ARRAY_A)[0];
+                        $ue = $scdb->get_results("SELECT * FROM onboarding_unemployed WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        $emp = $scdb->get_results("SELECT * FROM onboarding_employed WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        $uel = $scdb->get_results("SELECT * FROM ilr_ESMType_LOU WHERE code = '" . $ue['unemploymentLength'] . "'", ARRAY_A)[0];
+                        $ben = $scdb->get_results("SELECT * FROM ilr_ESMType_BSI WHERE code = '" . $ue['benefits'] . "'", ARRAY_A)[0];
+                        ?>
+                        <p class="mt-3 row_border"><strong class="mr-3">Employment Status:
+                            </strong><br><?php echo $emt['be_display']; ?></p>
+
+                        <?php if ($et['employmentCode'] == 10) { ?>
+
+                            <p class="mt-3 row_border"><strong class="mr-3">Hours per week: </strong><br>
+                                <?php echo $emp['hoursWorked'] == 1 ? '0 - 10 hours per week' : null; ?>
+                                <?php echo $emp['hoursWorked'] == 2 ? '11 - 20 hours per week' : null; ?>
+                                <?php echo $emp['hoursWorked'] == 3 ? '21 - 30 hours per week' : null; ?>
+                                <?php echo $emp['hoursWorked'] == 4 ? '31 hours or more per week' : null; ?>
+                            </p>
+                            <p class="mt-3 row_border"><strong class="mr-3">Employed for: </strong><br>
+                                <?php echo $emp['employmentLength'] == 5 ? 'Up to 3 months' : null; ?>
+                                <?php echo $emp['employmentLength'] == 6 ? '4 - 6 months' : null; ?>
+                                <?php echo $emp['employmentLength'] == 7 ? '7 - 12 months' : null; ?>
+                                <?php echo $emp['employmentLength'] == 8 ? '12+ months' : null; ?>
+                            </p>
+                            <p class="mt-3 row_border"><strong class="mr-3">Risk of Redundancy: </strong><br>
+                                <?php if ($emp['redundancy'] > 0) {
+                                    echo "Yes";
+                                } else {
+                                    echo "No";
+                                } ?>
+                            </p>
+                        <?php } ?>
+
+                        <?php if ($et['employmentCode'] == 11 || $et['employmentCode'] == 12) { ?>
+
+                            <p class="mt-3"><strong class="mr-3">How long unemployed: </strong><br>
+                                <?php echo $ue['unemploymentLength'] == 1 ? 'Less than 6 months' : null; ?>
+                                <?php echo $ue['unemploymentLength'] == 2 ? '6-11 months' : null; ?>
+                                <?php echo $ue['unemploymentLength'] == 3 ? '12-23 months' : null; ?>
+                                <?php echo $ue['unemploymentLength'] == 4 ? '24-35 months' : null; ?>
+                                <?php echo $ue['unemploymentLength'] == 5 ? '36 months or more' : null; ?>
+                            </p>
+                            <p class="mt-3"><strong class="mr-3">Benefits Claimed: </strong><br><?php echo $ben['be_display']; ?>
+                            </p>
+                            <?php if ($ue['benefits'] == 4) {
+                                if ($ue['usType'] == "'Singl" || $ue['usType'] == 'Single') {
+                                    $ut = 'Single';
+                                } else {
+                                    $ut = 'None Selected';
+                                }
+                            ?>
+                                <p class="mt-3"><strong class="mr-3">Type of Universal Credit: </strong><br> <?php echo $ut; ?></p>
+                        <?php }
+                        } ?>
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Personal Goals", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div><i class="fas fa-id-badge mr-3"></i> Personal Goals</div>
+                            </h4>
+                        </div>
+                        <?php
+                        $opg = $scdb->get_results("SELECT * FROM onboarding_personal_goals WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        ?>
+                        <p class="mt-3">
+                            <?php echo $opg['personalGoals']; ?>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Prior Attainments", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div>Prior Attainment</div>
+                            </h4>
+                        </div>
+                        <?php
+                        $pa = $scdb->get_results("SELECT * FROM onboarding_prior_attainments WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        ?>
+                        <hr class="mt-2 mb-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Highest Qualification:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php
+                                if ($pa['maxLevel']) {
+                                    switch ($pa['maxLevel']) {
+                                        case "1":
+                                            echo "Entry level";
+                                            break;
+                                        case "2":
+                                            echo "Level 1";
+                                            break;
+                                        case "3":
+                                            echo "Level 2";
+                                            break;
+                                        case "4":
+                                            echo "Full Level 2";
+                                            break;
+                                        case "5":
+                                            echo "Level 3";
+                                            break;
+                                        case "6":
+                                            echo "Full Level 3";
+                                            break;
+                                        case "7":
+                                            echo "Level 4";
+                                            break;
+                                        case "8":
+                                            echo "Level 5";
+                                            break;
+                                        case "9":
+                                            echo "Level 6";
+                                            break;
+                                        case "10":
+                                            echo "Level 7+";
+                                            break;
+                                        case "99":
+                                            echo "No Prior Qualifications";
+                                            break;
+                                    }
+                                } else {
+                                    echo "Unknown";
+                                }
+                                ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-7">
+                                <strong>English GCSE A*-C or 4-9:</strong>
+                            </div>
+                            <div class="col-5 d-flex justify-content-end">
+                                <?php echo $pa['englishPass'] == 1 ? 'Yes' : 'No'; ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-7">
+                                <strong>Maths GCSE A*-C or 4-9:</strong>
+                            </div>
+                            <div class="col-5 d-flex justify-content-end">
+                                <?php echo $pa['mathsPass'] == 1 ? 'Yes' : 'No'; ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Access Restrictions", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div><i class="fas fa-id-badge mr-3"></i> Access Restrictions</div>
+                            </h4>
+                            <?php
+                            if ($aul != 17) {
+                            ?>
+                                <a href="init-assessment.php?id=<?php echo $cus['ID']; ?>&target=access-restriction"
+                                    title="Edit Learner" class="white"><i class="fas fa-pencil-alt fa-md"></i></a>
+                            <?php
+                            }
+                            ?>
+                        </div>
+                        <?php
+                        $accessRestriction = $scdb->get_results("SELECT * FROM onboarding_access_restriction WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        ?>
+                        <p class="mt-3">
+                            <?php echo $accessRestriction['restrictions']; ?>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("LLDD and Health Concerns", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div>Learner Health</div>
+                            </h4>
+                        </div>
+                        <hr class="mt-2 mb-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Status:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end text-right">
+                                <?php
+                                if ($lldd['lldd'] == 2) {
+                                ?>
+                                    2 - Learner does not consider himself or herself to have a learning difficulty and/or disability and/or health problem.
+                                <?php
+                                } else if ($lldd['lldd'] == 1) {
+                                ?>
+                                    1 - Learner considers himself or herself to have a learning difficulty and/or disability and/or health problem.
+                                <?php
+                                } else {
+                                ?>
+                                    Unknown
+                                <?php
+                                }
+                                ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Disclosed:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end text-right">
+                                <?php
+                                if (is_array($ahps) && count($ahps) > 0) {
+                                    foreach ($ahps as $key => $ahp) {
+                                        if ($key > 0) {
+                                            echo "<br>";
+                                        }
+
+                                        $issue = $scdb->get_row("SELECT * FROM ilr_LDDCat WHERE code = '" . $ahp->healthProblemID . "';");
+                                        echo $issue->fe_display;
+                                    }
+                                } else {
+                                    echo "None";
+                                }
+                                ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Primary Concern:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php
+                                $phc = $scdb->get_results("SELECT * FROM onboarding_health_problems WHERE leadID = '" . $cus['ID'] . "' AND isPrimary = '1'", ARRAY_A)[0];
+                                $pissue = $scdb->get_results("SELECT * FROM ilr_LDDCat WHERE code = '" . $phc['healthProblemID'] . "'", ARRAY_A)[0];
+                                echo $pissue['be_display'] ? $pissue['be_display'] : "None";
+                                ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Active EHCP:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php
+                                if ($lldd['ehcp']) {
+                                    echo $lldd['ehcp'];
+                                } else {
+                                    echo "Unknown";
+                                }
+                                ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>ALS Meeting:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php
+                                if ($lldd['ALSMeeting']) {
+                                    if ($lldd['ALSMeeting'] == 1) {
+                                        echo "Requested";
+                                    } else {
+                                        echo "No";
+                                    }
+                                } else {
+                                    echo "Unknown";
+                                }
+                                ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                        <div class="row align-items-center py-2">
+                            <div class="col-4">
+                                <strong>Pastoral Support:</strong>
+                            </div>
+                            <div class="col-8 d-flex justify-content-end">
+                                <?php
+                                if ($lldd['ASPDetail']) {
+                                    if ($lldd['ASPDetail'] == '') {
+                                        echo "Nothing specified.";
+                                    } else {
+                                        echo $lldd['ASPDetail'];
+                                    }
+                                } else {
+                                    echo "Unknown";
+                                }
+                                ?>
+                            </div>
+                        </div>
+                        <hr class="my-0">
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Target Employment", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div><i class="fas fa-id-badge mr-3"></i> Target Employment</div>
+                            </h4>
+                            <?php
+                            if ($aul != 17) {
+                            ?>
+                                <a href="init-assessment.php?id=<?php echo $cus['ID']; ?>&target=target-employment"
+                                    title="Edit Learner" class="white"><i class="fas fa-pencil-alt fa-md"></i></a>
+                            <?php
+                            }
+                            ?>
+                        </div>
+                        <?php
+                        $accessRestriction = $scdb->get_results("SELECT employmentTypeID FROM onboarding_target_employment WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A);
+                        ?>
+                        <p class="mt-3">
+                        <ul>
+                            <?php foreach ($accessRestriction as $restriction) {
+                                $restriction = implode($restriction);
+                                $employmentTypes = $scdb->get_row("SELECT be_display FROM target_employment_types WHERE ID = " . $restriction . " ORDER BY ID ASC", ARRAY_A); ?>
+                                <li><?php echo implode($employmentTypes); ?></li>
+                            <?php } ?>
+                        </ul>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Goals and Aspirations", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div>Goals and Aspirations</div>
+                            </h4>
+                            <?php
+                            if ($aul != 17) {
+                            ?>
+                                <a href="init-assessment.php?id=<?php echo $cus['ID']; ?>&target=goals-aspirations"
+                                    title="Edit Learner" class="white"><i class="fas fa-pencil-alt fa-md"></i></a>
+                            <?php
+                            }
+                            ?>
+                        </div>
+                        <?php
+                        $oga = $scdb->get_results("SELECT * FROM assessment_goals_aspirations WHERE assessmentID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        ?>
+                        <p class="mt-3 row_border"><strong class="mr-3">Short term goal: </strong><br>
+                            <?php echo $oga['shortTermGoals']; ?>
+                        </p>
+                        <p class="mt-3 row_border"><strong class="mr-3">Long term goal: </strong><br>
+                            <?php echo $oga['longTermGoals']; ?>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        if (in_array("Work Experience", $pages)) {
+        ?>
+            <div class="grid-item">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row section_title align-items-centre justify-content-md-between">
+                            <h4 class="card-title mb-0">
+                                <div>Work Experience</div>
+                            </h4>
+                            <?php
+                            if ($aul != 17) {
+                            ?>
+                                <a href="init-assessment.php?id=<?php echo $cus['ID']; ?>&target=work-experience"
+                                    title="Edit Learner" class="white"><i class="fas fa-pencil-alt fa-md"></i></a>
+                            <?php
+                            }
+                            ?>
+                        </div>
+                        <?php
+                        $owe = $scdb->get_results("SELECT * FROM onboarding_work_experience WHERE leadID = '" . $cus['ID'] . "'", ARRAY_A)[0];
+                        ?>
+                        <p class="mt-3 row_border"><strong class="mr-3">Short term goal: </strong><br>
+                            <?php echo $owe['experienceInField']; ?>
+                        </p>
+                        <p class="mt-3 row_border"><strong class="mr-3">Long term goal: </strong><br>
+                            <?php echo $owe['experienceNotInField']; ?>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        <?php
+        }
+        ?>
+    </div>
+
+    <style>
+        .card {
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 1.5rem;
+            background: #ffffff;
+        }
+
+        .card-header {
+            background-color: #0d80c1;
+            color: white;
+            border-top-left-radius: 8px !important;
+            border-top-right-radius: 8px !important;
+            border-bottom: 0;
+            padding: 1rem 1.25rem;
+        }
+
+        .card-header h5 {
+            font-weight: 700;
+            margin-bottom: 0;
+            font-size: 1.1rem;
+            line-height: 1.4;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+            background-color: #ffffff;
+            border-bottom-left-radius: 8px;
+            border-bottom-right-radius: 8px;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            font-weight: normal;
+            color: #212529;
+            margin-bottom: 0.5rem;
+            line-height: 1.5;
+        }
+
+
+        .form-control {
+            background-color: #f8f9fa;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            padding: 0.5rem 0.75rem;
+            transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+        }
+
+        .form-control:focus {
+            border-color: #6a0dad;
+            /* Purple border color */
+            box-shadow: 0 0 0 0.2rem rgba(106, 13, 173, 0.25);
+            /* Purple box-shadow */
+        }
+
+
+
+        .form-check-input[type="radio"],
+        .form-check-input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin: 0;
+            margin-right: 0.35rem;
+            border: 1px solid #ced4da;
+            border-radius: 3px !important;
+            cursor: pointer;
+            position: relative;
+            top: 0;
+            appearance: none;
+            -webkit-appearance: none;
+            background-color: #fff;
+        }
+
+        .form-check-input[type="radio"]:checked,
+        .form-check-input[type="checkbox"]:checked {
+            background-color: #6244a6;
+            border-color: #6a0dad;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10l3 3l6-6'/%3e%3c/svg%3e");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: 14px;
+        }
+
+        .form-check-input[type="radio"]:hover,
+        .form-check-input[type="checkbox"]:hover {
+            border-color: #6a0dad;
+        }
+
+        .form-check-input[type="radio"]:focus,
+        .form-check-input[type="checkbox"]:focus {
+            border-color: #6a0dad;
+            box-shadow: 0 0 0 0.2rem rgba(106, 13, 173, 0.25);
+            outline: none;
+        }
+
+        .form-check {
+            display: inline-flex;
+            align-items: center;
+            margin: 0;
+            padding: 0;
+            min-height: auto;
+        }
+
+        .form-check-label {
+            font-size: 1rem;
+            margin: 0;
+            padding: 0;
+            cursor: pointer;
+            color: #495057;
+            font-weight: normal;
+        }
+
+
+        .checkbox-group,
+        .d-flex.gap-3 {
+            display: flex !important;
+            gap: 3rem !important;
+            margin: 0.75rem 0;
+            align-items: center;
+            flex-wrap: nowrap;
+        }
+
+        .input-group-prepend .input-group-text {
+            background-color: #f8f9fa;
+            border-color: #dee2e6;
+        }
+
+
+        .text-muted {
+            color: #6c757d !important;
+            font-size: 0.9rem;
+            margin-left: 0.5rem;
+        }
+
+
+        input[type="date"].form-control {
+            padding: 0.375rem 0.75rem;
+            height: calc(1.5em + 0.75rem + 2px);
+        }
+
+
+        .form-control-light {
+            background-color: #e9ecef;
+        }
+
+        .input-group-custom {
+            display: flex;
+            flex-direction: column;
+        }
+
+
+        .gx-4 {
+            --bs-gutter-x: 2rem;
+        }
+    </style>
+</div>

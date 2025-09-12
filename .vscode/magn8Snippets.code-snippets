@@ -1,0 +1,316 @@
+{
+  // Place your Magn8 workspace snippets here. Each snippet is defined under a snippet name and has a scope, prefix, body and
+  // description. Add comma separated ids of the languages where the snippet is applicable in the scope field. If scope
+  // is left empty or omitted, the snippet gets applied to all languages. The prefix is what is
+  // used to trigger the snippet and the body will be expanded and inserted. Possible variables are:
+  // $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders.
+  // Placeholders with the same ids are connected.
+  // Example:
+  // "Print to console": {
+  // 	"scope": "javascript,typescript",
+  // 	"prefix": "log",
+  // 	"body": [
+  // 		"console.log('$1');",
+  // 		"$2"
+  // 	],
+  // 	"description": "Log output to console"
+  // }
+
+  //PHP BLOCKS
+
+  "SQL Insert": {
+    "prefix": ["insert"],
+    "scope": "php",
+    "body": [
+      "\\$inserted = \\$scdb->insert(\"${1:table}\"",
+      "[",
+      "    \"${2:column}\" => \\$${0:variable},",
+      "]);"
+    ],
+    "description": "EZSQL Insert Template."
+  },
+
+  "SQL Update": {
+    "prefix": ["update"],
+    "scope": "php",
+    "body": [
+      "\\$updated = \\$scdb->query(\"UPDATE ${1:table} SET",
+      "    ${2:column} = '\" . \\$${3:variable} . \"',",
+      "    WHERE ID = '\" . \\$${0:ID} . \"';\"",
+      ");"
+    ],
+    "description": "EZSQL Update Template."
+  },
+
+  "SQL SELECT ROW": {
+    "prefix": ["row"],
+    "scope": "php",
+    "body": [
+      "\\$${1:variable} = \\$scdb->get_row(\"SELECT * FROM ${2:table} WHERE ID = '\" . \\$${0:ID} . \"';\");"
+    ],
+    "description": "EZSQL Get Row Template."
+  },
+
+  "SQL SELECT RESULTS": {
+    "prefix": ["results"],
+    "scope": "php",
+    "body": [
+      "\\$${1:variable} = \\$scdb->get_results(\"SELECT * FROM ${2:table} WHERE ${3:column} = '\" . \\$${0:value} . \"';\");"
+    ],
+    "description": "EZSQL Get Results Template."
+  },
+
+  "SQL SIMPLE INSERT": {
+    "prefix": ["simpleInsert"],
+    "scope": "php",
+    "body": [
+      "\\$insertArgs =",
+      "[",
+      "    'tableName' => '${1:tableName}',",
+      "    'column' => \\$${2:value}",
+      "];",
+      "",
+      "\\$inserted = simpleInsert(\\$insertArgs);"
+    ],
+    "description": "EZSQL Simple Insert Template."
+  },
+
+  "SQL SIMPLE UPDATE": {
+    "prefix": ["simpleUpdate"],
+    "scope": "php",
+    "body": [
+      "\\$insertArgs =",
+      "[",
+      "    'tableName' => '${1:tableName}',",
+      "    'column' => \\$${2:value}",
+      "];",
+      "",
+      "\\$conditions =",
+      "[",
+      "    'column' => ${3:condition}",
+      "];",
+      "",
+      "\\$updated = simpleUpdate(\\$insertArgs, \\$conditions);"
+    ],
+    "description": "EZSQL Simple Update Template."
+  },
+
+  "SQL SIMPLE DELETE": {
+    "prefix": ["simpleDelete"],
+    "scope": "php",
+    "body": [
+      "\\$conditions =",
+      "[",
+      "    'column' => ${2:condition}",
+      "];",
+      "",
+      "\\$deleted = simpleDelete('${1:tableName}', \\$conditions);"
+    ],
+    "description": "EZSQL Simple Delete Template."
+  },
+
+  "SQL SIMPLE ROW": {
+    "prefix": ["simpleRow"],
+    "scope": "php",
+    "body": [
+      "\\$conditions =",
+      "[",
+      "    'column' => ${3:condition}",
+      "];",
+      "",
+      "\\$${1:variable} = simpleRow('${2:tableName}', \\$conditions);"
+    ],
+    "description": "EZSQL Simple Row Template."
+  },
+
+  "SQL SIMPLE RESULTS": {
+    "prefix": ["simpleResults"],
+    "scope": "php",
+    "body": [
+      "\\$conditions =",
+      "[",
+      "    'column' => ${3:condition}",
+      "];",
+      "",
+      "\\$${1:variable} = simpleResults('${2:tableName}', \\$conditions);"
+    ],
+    "description": "EZSQL Simple Results Template."
+  },
+
+  "DETECT FORM SUBMISSION": {
+    "prefix": ["post"],
+    "scope": "php",
+    "body": [
+      "if (\\$_SERVER['REQUEST_METHOD'] == 'POST' && \\$_POST['${1:buttonName}'] == '${1:buttonName}')",
+      "{",
+      "    $0",
+      "}"
+    ],
+    "description": "PHP Form Handler Template."
+  },
+
+  "CLEAN FORM INPUT": {
+    "prefix": ["clean"],
+    "scope": "php",
+    "body": [
+      "\\$${1:value} = isset(\\$_POST['${1:value}']) ? addslashes(\\$_POST['${1:value}']) : \"\";$0"
+    ],
+    "description": "PHP Clean Input Template."
+  },
+
+  "QUERY VARIABLE": {
+    "prefix": ["qvar"],
+    "scope": "php, sql",
+    "body": ["'\" . \\$${1:variable} . \"'${0}"],
+    "description": "SQL query variable template for George."
+  },
+
+  //HTML ELEMENTS
+
+  "PHP Page Template": {
+    "prefix": ["pagetemplate"],
+    "scope": "php, html",
+    "body": [
+      "<?php",
+      "/*error_reporting(E_ALL);",
+      "ini_set(\"display_errors\", 1);*/",
+      "include 'load.php';",
+      "get_header_top();",
+      "?>",
+      "<!-- INSERT PAGE DEPENDANT HEAD FILES -->",
+      "<link rel=\"stylesheet\" type=\"text/css\" href=\"assets/node_modules/datatables.net-bs4/css/dataTables.bootstrap4.css\">",
+      "<link rel=\"stylesheet\" type=\"text/css\" href=\"assets/node_modules/datatables.net-bs4/css/responsive.dataTables.min.css\">",
+      "",
+      "<body class=\"horizontal-nav skin-megna fixed-layout\">",
+      "    <!-- END OF PAGE HEAD FILES -->",
+      "    <?php get_header_end(); ?>",
+      "    <div class=\"preloader\">",
+      "        <div class=\"loader\">",
+      "            <div class=\"loader__figure\"></div>",
+      "            <p class=\"loader__label\">${1:page_title}</p>",
+      "        </div>",
+      "    </div>",
+      "",
+      "    <div id=\"main-wrapper\">",
+      "        <?php",
+      "        get_topbar();",
+      "        get_leftbar();",
+      "        ?>",
+      "        <div class=\"page-wrapper\">",
+      "            <div class=\"container-fluid\">",
+      "",
+      "                <?php",
+      "                calc_breadcrumbs(\\$_SERVER['PHP_SELF'], \\$_GET, \"${2:breadcrumb_title}\");",
+      "                close_breadcrumbs();",
+      "                ?>",
+      "",
+      "                <!--- PAGE CONTENT --->",
+      "                <div class=\"row\">",
+      "                    <div class=\"col-12 col-md-${3:12}\">",
+      "                        <div class=\"card\">",
+      "                            <div class=\"card-body\">",
+      "                                ${4:content}",
+      "                            </div>",
+      "                        </div>",
+      "                    </div>",
+      "                </div>",
+      "            </div>",
+      "        </div>",
+      "",
+      "        <footer class=\"footer\">",
+      "            <?php include(\"inc/footer-text.php\"); ?>",
+      "        </footer>",
+      "    </div>",
+      "",
+      "    <script src=\"assets/node_modules/jquery/jquery-3.2.1.min.js\"></script>",
+      "    <!-- Bootstrap popper Core JavaScript -->",
+      "    <script src=\"assets/node_modules/bootstrap/dist/js/bootstrap.min.js\"></script>",
+      "    <!--Custom JavaScript -->",
+      "    <script src=\"dist/js/custom.min.js\"></script>",
+      "    <script src=\"assets/node_modules/datatables.net/js/jquery.dataTables.min.js\"></script>",
+      "    <script src=\"assets/node_modules/datatables.net-bs4/js/dataTables.responsive.min.js\"></script>",
+      "    <script src=\"dist/js/perfect-scrollbar.jquery.min.js\"></script>",
+      "    <script>",
+      "        ${5:// Your custom JavaScript code here}",
+      "    </script>",
+      "</body>",
+      "",
+      "</html>"
+    ],
+    "description": "PHP Page Template with DataTables and Bootstrap setup."
+  },
+
+  "PAGE CONTENT": {
+    "prefix": ["page"],
+    "scope": "html",
+    "body": [
+      "<div class=\"row\">",
+      "    <div class=\"col-12 col-md-${1:8}\">",
+      "        <div class=\"card\">",
+      "            <div class=\"card-body\">",
+      "                <h4 class=\"card-title section_title\">${2:title}</h4>",
+      "                $0",
+      "            </div>",
+      "        </div>",
+      "    </div>",
+      "    <div class=\"col-12 col-md-${3:4}\">",
+      "        <div class=\"${4|card,card bg-dark|}\">",
+      "            <div class=\"card-body\">",
+      "                <h3>Information</h3>",
+      "                <p>Placeholder</p>",
+      "            </div>",
+      "        </div>",
+      "    </div>",
+      "</div>"
+    ],
+    "description": "HTML Form Group Template."
+  },
+
+  "FORM GROUP": {
+    "prefix": ["group"],
+    "scope": "html",
+    "body": ["<div class=\"form-group row\">", "    $0", "</div>"],
+    "description": "HTML Form Group Template."
+  },
+
+  "FORM INPUT": {
+    "prefix": ["finput"],
+    "scope": "html",
+    "body": [
+      "<div class=\"col-sm-${1:6}\">",
+      "    <label for=\"${2:variable}\" class=\"col-sm-12 control-label\">${3:label}</label>",
+      "    <div class=\"input-group\">",
+      "        <div class=\"input-group-prepend\"><span class=\"input-group-text\"><i class=\"fas fa-${4:user}\"></i></span></div>",
+      "        <input type=\"text\" name=\"${2:variable}\" class=\"form-control\" placeholder=\"${5:placeholder}\">",
+      "    </div>",
+      "</div>"
+    ],
+    "description": "HTML Form Input Template."
+  },
+
+  "FORM SELECT": {
+    "prefix": ["fselect"],
+    "scope": "html",
+    "body": [
+      "<div class=\"col-sm-${1:6}\">",
+      "    <label for=\"${2:variable}\" class=\"col-sm-12 control-label\">${3:label}</label>",
+      "    <div class=\"input-group\">",
+      "        <div class=\"input-group-prepend\"><span class=\"input-group-text\"><i class=\"fas fa-${4:user}\"></i></span></div>",
+      "        <select name=\"${2:variable}\" class=\"form-control\">",
+      "            <option value=\"\" selected>--- Please Select ---</option>",
+      "            <?php",
+      "                \\$${5:list} = \\$scdb->get_results(\"SELECT * FROM ${6:query};\");",
+      "                foreach (\\$${5:list} as \\$${7:record})",
+      "                {",
+      "            ?>",
+      "                    <option value=\"<?php echo \\$${7:record}->ID; ?>\"><?php echo \\$${7:record}->${8:column}; ?></option>",
+      "            <?php",
+      "                }",
+      "            ?>",
+      "        </select>",
+      "    </div>",
+      "</div>"
+    ],
+    "description": "HTML Form Input Template."
+  }
+}

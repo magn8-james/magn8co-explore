@@ -1,0 +1,230 @@
+[20-Dec-2023 12:48:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function phone_number() in /home/magn8designs/public_html/demo/eoi/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/magn8designs/public_html/demo/eoi/index.php on line 13
+[20-Dec-2023 12:51:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_eoi_header_top() in /home/magn8designs/public_html/demo/eoi/index.php:105
+Stack trace:
+#0 {main}
+  thrown in /home/magn8designs/public_html/demo/eoi/index.php on line 105
+[25-Jan-2024 13:26:52 UTC] PHP Fatal error:  Uncaught ClickSend\ApiException: [401] Client error: `POST https://rest.clicksend.com/v3/sms/send` resulted in a `401 Unauthorized` response:
+{"http_code":401,"response_code":"UNAUTHORIZED","response_msg":"Authorization failed.","data":null}
+ in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php:4402
+Stack trace:
+#0 /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php(4377): ClickSend\Api\SMSApi->smsSendPostWithHttpInfo(Object(ClickSend\Model\SmsMessageCollection))
+#1 /home/magn8designs/public_html/demo/eoi/index.php(94): ClickSend\Api\SMSApi->smsSendPost(Object(ClickSend\Model\SmsMessageCollection))
+#2 {main}
+  thrown in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php on line 4402
+[01-Feb-2024 08:21:17 UTC] PHP Fatal error:  Uncaught ClickSend\ApiException: [401] Client error: `POST https://rest.clicksend.com/v3/sms/send` resulted in a `401 Unauthorized` response:
+{"http_code":401,"response_code":"UNAUTHORIZED","response_msg":"Authorization failed.","data":null}
+ in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php:4402
+Stack trace:
+#0 /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php(4377): ClickSend\Api\SMSApi->smsSendPostWithHttpInfo(Object(ClickSend\Model\SmsMessageCollection))
+#1 /home/magn8designs/public_html/demo/eoi/index.php(94): ClickSend\Api\SMSApi->smsSendPost(Object(ClickSend\Model\SmsMessageCollection))
+#2 {main}
+  thrown in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php on line 4402
+[01-Feb-2024 08:22:31 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8designs/public_html/demo/eoi/index.php on line 8
+[01-Feb-2024 08:22:31 UTC] PHP Notice:  Undefined index: programme in /home/magn8designs/public_html/demo/eoi/index.php on line 25
+[01-Feb-2024 08:22:33 UTC] PHP Fatal error:  Uncaught ClickSend\ApiException: [401] Client error: `POST https://rest.clicksend.com/v3/sms/send` resulted in a `401 Unauthorized` response:
+{"http_code":401,"response_code":"UNAUTHORIZED","response_msg":"Authorization failed.","data":null}
+ in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php:4402
+Stack trace:
+#0 /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php(4377): ClickSend\Api\SMSApi->smsSendPostWithHttpInfo(Object(ClickSend\Model\SmsMessageCollection))
+#1 /home/magn8designs/public_html/demo/eoi/index.php(94): ClickSend\Api\SMSApi->smsSendPost(Object(ClickSend\Model\SmsMessageCollection))
+#2 {main}
+  thrown in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php on line 4402
+[01-Feb-2024 08:23:21 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8designs/public_html/demo/eoi/index.php on line 8
+[01-Feb-2024 08:23:52 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8designs/public_html/demo/eoi/index.php on line 8
+[01-Feb-2024 08:24:06 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8designs/public_html/demo/eoi/index.php on line 8
+[01-Feb-2024 08:24:06 UTC] PHP Notice:  Undefined index: programme in /home/magn8designs/public_html/demo/eoi/index.php on line 25
+[01-Feb-2024 08:24:08 UTC] PHP Fatal error:  Uncaught ClickSend\ApiException: [401] Client error: `POST https://rest.clicksend.com/v3/sms/send` resulted in a `401 Unauthorized` response:
+{"http_code":401,"response_code":"UNAUTHORIZED","response_msg":"Authorization failed.","data":null}
+ in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php:4402
+Stack trace:
+#0 /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php(4377): ClickSend\Api\SMSApi->smsSendPostWithHttpInfo(Object(ClickSend\Model\SmsMessageCollection))
+#1 /home/magn8designs/public_html/demo/eoi/index.php(94): ClickSend\Api\SMSApi->smsSendPost(Object(ClickSend\Model\SmsMessageCollection))
+#2 {main}
+  thrown in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php on line 4402
+[01-Feb-2024 08:24:49 UTC] PHP Fatal error:  Uncaught ClickSend\ApiException: [401] Client error: `POST https://rest.clicksend.com/v3/sms/send` resulted in a `401 Unauthorized` response:
+{"http_code":401,"response_code":"UNAUTHORIZED","response_msg":"Authorization failed.","data":null}
+ in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php:4402
+Stack trace:
+#0 /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php(4377): ClickSend\Api\SMSApi->smsSendPostWithHttpInfo(Object(ClickSend\Model\SmsMessageCollection))
+#1 /home/magn8designs/public_html/demo/eoi/index.php(94): ClickSend\Api\SMSApi->smsSendPost(Object(ClickSend\Model\SmsMessageCollection))
+#2 {main}
+  thrown in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php on line 4402
+[01-Feb-2024 08:25:12 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8designs/public_html/demo/eoi/index.php on line 8
+[01-Feb-2024 08:25:13 UTC] PHP Fatal error:  Uncaught ClickSend\ApiException: [401] Client error: `POST https://rest.clicksend.com/v3/sms/send` resulted in a `401 Unauthorized` response:
+{"http_code":401,"response_code":"UNAUTHORIZED","response_msg":"Authorization failed.","data":null}
+ in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php:4402
+Stack trace:
+#0 /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php(4377): ClickSend\Api\SMSApi->smsSendPostWithHttpInfo(Object(ClickSend\Model\SmsMessageCollection))
+#1 /home/magn8designs/public_html/demo/eoi/index.php(94): ClickSend\Api\SMSApi->smsSendPost(Object(ClickSend\Model\SmsMessageCollection))
+#2 {main}
+  thrown in /home/magn8designs/public_html/demo/vendor/clicksend/clicksend-php/lib/Api/SMSApi.php on line 4402
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Required parameter $fromTable follows optional parameter $totable in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 328
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 464
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 472
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 488
+[21-Mar-2024 10:40:51 UTC] PHP Warning:  The magic method ezsql\Database::__wakeup() must have public visibility in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database.php on line 24
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Required parameter $keyAndValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 726
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:40:51 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:40:51 UTC] PHP Warning:  Undefined array key "sid" in /home/magn8co/public_html/netcom/eoi/index.php on line 9
+[21-Mar-2024 10:40:51 UTC] PHP Warning:  Undefined array key "st" in /home/magn8co/public_html/netcom/eoi/index.php on line 10
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Required parameter $fromTable follows optional parameter $totable in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 328
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 464
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 472
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 488
+[21-Mar-2024 10:41:14 UTC] PHP Warning:  The magic method ezsql\Database::__wakeup() must have public visibility in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database.php on line 24
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Required parameter $keyAndValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 726
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:41:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 10:41:14 UTC] PHP Warning:  Undefined array key "sid" in /home/magn8co/public_html/netcom/eoi/index.php on line 9
+[21-Mar-2024 10:41:14 UTC] PHP Warning:  Undefined array key "st" in /home/magn8co/public_html/netcom/eoi/index.php on line 10
+[21-Mar-2024 10:41:14 UTC] PHP Fatal error:  Uncaught TypeError: ezsql\Database\ez_pdo::escape(): Argument #1 ($str) must be of type string, null given, called in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('leads', Array, 'INSERT')
+#2 /home/magn8co/public_html/netcom/eoi/index.php(25): ezsql\ezQuery->insert('leads', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Required parameter $fromTable follows optional parameter $totable in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 328
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 464
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 472
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 488
+[21-Mar-2024 12:04:49 UTC] PHP Warning:  The magic method ezsql\Database::__wakeup() must have public visibility in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database.php on line 24
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Required parameter $keyAndValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 726
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:04:49 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:04:49 UTC] PHP Warning:  Undefined array key "sid" in /home/magn8co/public_html/netcom/eoi/index.php on line 9
+[21-Mar-2024 12:04:49 UTC] PHP Warning:  Undefined array key "st" in /home/magn8co/public_html/netcom/eoi/index.php on line 10
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Required parameter $fromTable follows optional parameter $totable in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 328
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 464
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 472
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 488
+[21-Mar-2024 12:05:21 UTC] PHP Warning:  The magic method ezsql\Database::__wakeup() must have public visibility in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database.php on line 24
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Required parameter $keyAndValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 726
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:05:21 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:05:21 UTC] PHP Warning:  Undefined array key "sid" in /home/magn8co/public_html/netcom/eoi/index.php on line 9
+[21-Mar-2024 12:05:21 UTC] PHP Warning:  Undefined array key "st" in /home/magn8co/public_html/netcom/eoi/index.php on line 10
+[21-Mar-2024 12:05:21 UTC] PHP Fatal error:  Uncaught TypeError: ezsql\Database\ez_pdo::escape(): Argument #1 ($str) must be of type string, null given, called in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('leads', Array, 'INSERT')
+#2 /home/magn8co/public_html/netcom/eoi/index.php(25): ezsql\ezQuery->insert('leads', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Required parameter $fromTable follows optional parameter $totable in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 328
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 464
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 472
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 488
+[21-Mar-2024 12:06:45 UTC] PHP Warning:  The magic method ezsql\Database::__wakeup() must have public visibility in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database.php on line 24
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Required parameter $keyAndValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 726
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:06:45 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 12:06:45 UTC] PHP Warning:  Undefined array key "sid" in /home/magn8co/public_html/netcom/eoi/index.php on line 9
+[21-Mar-2024 12:06:45 UTC] PHP Warning:  Undefined array key "st" in /home/magn8co/public_html/netcom/eoi/index.php on line 10
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Required parameter $fromTable follows optional parameter $totable in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 328
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 464
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 472
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 488
+[21-Mar-2024 15:58:35 UTC] PHP Warning:  The magic method ezsql\Database::__wakeup() must have public visibility in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database.php on line 24
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Required parameter $keyAndValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 726
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:35 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:35 UTC] PHP Warning:  Undefined array key "sid" in /home/magn8co/public_html/netcom/eoi/index.php on line 9
+[21-Mar-2024 15:58:35 UTC] PHP Warning:  Undefined array key "st" in /home/magn8co/public_html/netcom/eoi/index.php on line 10
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Required parameter $fromTable follows optional parameter $totable in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 328
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 464
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 472
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Required parameter $keyValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezFunctions.php on line 488
+[21-Mar-2024 15:58:48 UTC] PHP Warning:  The magic method ezsql\Database::__wakeup() must have public visibility in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database.php on line 24
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Required parameter $keyAndValue follows optional parameter $table in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 726
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:48 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/DInjector.php on line 132
+[21-Mar-2024 15:58:48 UTC] PHP Warning:  Undefined array key "sid" in /home/magn8co/public_html/netcom/eoi/index.php on line 9
+[21-Mar-2024 15:58:48 UTC] PHP Warning:  Undefined array key "st" in /home/magn8co/public_html/netcom/eoi/index.php on line 10
+[21-Mar-2024 15:58:48 UTC] PHP Fatal error:  Uncaught TypeError: ezsql\Database\ez_pdo::escape(): Argument #1 ($str) must be of type string, null given, called in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('leads', Array, 'INSERT')
+#2 /home/magn8co/public_html/netcom/eoi/index.php(25): ezsql\ezQuery->insert('leads', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[21-Mar-2024 16:34:43 UTC] PHP Fatal error:  Uncaught TypeError: Argument 1 passed to ezsql\Database\ez_pdo::escape() must be of the type string, null given, called in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('leads', Array, 'INSERT')
+#2 /home/magn8co/public_html/netcom/eoi/index.php(25): ezsql\ezQuery->insert('leads', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[22-Mar-2024 10:17:16 UTC] PHP Fatal error:  Uncaught TypeError: Argument 1 passed to ezsql\Database\ez_pdo::escape() must be of the type string, null given, called in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('leads', Array, 'INSERT')
+#2 /home/magn8co/public_html/netcom/eoi/index.php(25): ezsql\ezQuery->insert('leads', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[22-Mar-2024 10:23:52 UTC] PHP Fatal error:  Uncaught TypeError: Argument 1 passed to ezsql\Database\ez_pdo::escape() must be of the type string, null given, called in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('leads', Array, 'INSERT')
+#2 /home/magn8co/public_html/netcom/eoi/index.php(41): ezsql\ezQuery->insert('leads', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[22-Mar-2024 10:29:36 UTC] PHP Fatal error:  Uncaught TypeError: Argument 1 passed to ezsql\Database\ez_pdo::escape() must be of the type string, null given, called in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('leads', Array, 'INSERT')
+#2 /home/magn8co/public_html/netcom/eoi/index.php(42): ezsql\ezQuery->insert('leads', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[22-Mar-2024 10:31:00 UTC] PHP Fatal error:  Uncaught TypeError: Argument 1 passed to ezsql\Database\ez_pdo::escape() must be of the type string, null given, called in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('leads', Array, 'INSERT')
+#2 /home/magn8co/public_html/netcom/eoi/index.php(43): ezsql\ezQuery->insert('leads', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[22-Mar-2024 10:31:18 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/magn8co/public_html/netcom/eoi/index.php on line 8
+[22-Mar-2024 10:31:18 UTC] PHP Notice:  Undefined index: sid in /home/magn8co/public_html/netcom/eoi/index.php on line 9
+[22-Mar-2024 10:31:18 UTC] PHP Notice:  Undefined index: st in /home/magn8co/public_html/netcom/eoi/index.php on line 10
+[22-Mar-2024 10:31:18 UTC] PHP Notice:  Undefined variable: first_name in /home/magn8co/public_html/netcom/eoi/index.php on line 42
+[22-Mar-2024 10:31:18 UTC] PHP Notice:  Undefined variable: last_name in /home/magn8co/public_html/netcom/eoi/index.php on line 42
+[22-Mar-2024 10:31:18 UTC] PHP Fatal error:  Uncaught TypeError: Argument 1 passed to ezsql\Database\ez_pdo::escape() must be of the type string, null given, called in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php on line 752 and defined in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php:173
+Stack trace:
+#0 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(752): ezsql\Database\ez_pdo->escape(NULL)
+#1 /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/ezQuery.php(790): ezsql\ezQuery->_query_insert_replace('leads', Array, 'INSERT')
+#2 /home/magn8co/public_html/netcom/eoi/index.php(42): ezsql\ezQuery->insert('leads', Array)
+#3 {main}
+  thrown in /home/magn8co/public_html/netcom/vendor/ezsql/ezsql/lib/Database/ez_pdo.php on line 173
+[18-Jun-2024 14:24:14 UTC] PHP Warning:  Illegal string offset 'ID' in /home/magn8co/public_html/netcom/referral/index.php on line 61

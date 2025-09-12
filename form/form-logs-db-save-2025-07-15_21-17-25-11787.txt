@@ -1,0 +1,65 @@
+=== DATABASE OPERATIONS LOG ===
+Timestamp: 2025-07-15 21:17:25
+Learner ID: 11787
+
+✓ Updated leads table: Jon Prendergast updated 1 record in 'leads'.
+✓ Status updated from 'New Application' to 'Application Form Completed': Jon Prendergast updated 1 record in 'leads'.
+✓ Inserted onboarding_contact_details: Jon Prendergast inserted a new record into 'onboarding_contact_details' with an ID of '1048'.
+✓ Inserted onboarding_address: Jon Prendergast inserted a new record into 'onboarding_address' with an ID of '983'.
+✓ Inserted onboarding_emergency_contact: Jon Prendergast inserted a new record into 'onboarding_emergency_contact' with an ID of '767'.
+✓ Inserted onboarding_prior_attainments: Jon Prendergast inserted a new record into 'onboarding_prior_attainments' with an ID of '881'.
+✓ Inserted onboarding_lldd_health: Jon Prendergast inserted a new record into 'onboarding_lldd_health' with an ID of '885'.
+✓ Inserted onboarding_criminal_convictions: Jon Prendergast inserted a new record into 'onboarding_criminal_convictions' with an ID of '863'.
+✓ Inserted onboarding_residence_eligibility: Jon Prendergast inserted a new record into 'onboarding_residence_eligibility' with an ID of '865'.
+✓ Inserted onboarding_equal_opportunities: Jon Prendergast inserted a new record into 'onboarding_equal_opportunities' with an ID of '880'.
+✓ Inserted onboarding_personal_goals: Jon Prendergast inserted a new record into 'onboarding_personal_goals' with an ID of '767'.
+✓ Cleared existing health problems for learner 11787
+✓ Inserted health problem 5: Jon Prendergast inserted a new record into 'onboarding_health_problems' with an ID of '263'.
+✓ Set health problem 5 as primary: Jon Prendergast updated 1 record in 'onboarding_health_problems'.
+✓ File uploaded successfully: /learner_docs/EbftUTOdAJuLNefH_test.pdf
+✓ Inserted learner_docs record: Jon Prendergast inserted a new record into 'learner_docs' with an ID of '168'.
+
+=== FORM DATA SUMMARY ===
+title: 1
+other_title: 
+first_name: Magn8
+middle_name: 
+last_name: Test 3
+date_of_birth: 01/01/2000
+email: alfie@magn8.co.uk
+legal_sex: Male
+phone_number: 07518868576
+ni_number: AB132456C
+address: Unit 8
+postal_code: BB5 2AL
+next_of_kin_first_name: Test
+next_of_kin_last_name: Test
+relationship: 14
+next_of_kin_contact: 07518868576
+highest_education: 2
+ict_qualification: Level 1
+maths_qualification: Level 1
+english_qualification: Level 1
+learning_programme: No
+existing_qualifications: Test
+ehcp: No
+convictions: No
+local_authority: No
+benefits: No
+residency_status: UK national
+ethnicity: 31
+why_apprenticeship: Test
+health_condition: 1
+health_problems: 5
+health_most_impact: 5
+support_needed: Test
+job_role: Test Role
+role_type: New role
+start_date: 17/07/2025
+contracted_hours: 6
+identification_form: Passport
+contact_preference: No
+uploaded_file: /learner_docs/EbftUTOdAJuLNefH_test.pdf
+
+=== END OF DATABASE OPERATIONS ===
+✓ Welcome email sent successfully to learner 11787
