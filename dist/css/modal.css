@@ -1,0 +1,158 @@
+.custom-modal .modal-dialog {
+    max-width: 500px; 
+    
+}
+
+.custom-modal .modal-content {
+    background-color: #fff; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    border-radius: 8px; 
+    transition: transform 0.3s ease-out;
+    border: none;
+}
+
+.custom-modal .modal-header {
+    background-color: var(--primaryColour); 
+    padding: 1rem 1.5rem; 
+    border-top-left-radius: 8px; 
+    border-top-right-radius: 8px;
+    color: #fff; 
+    font-weight: 900; 
+    border-bottom: none; 
+}
+
+.custom-modal .modal-header .close {
+    color: #fff; 
+}
+
+.custom-modal .modal-body {
+    background-color: #fff; 
+    padding: 20px;
+    margin: 10px 0; 
+    text-align: center; 
+    font-size: 1rem; 
+}
+
+.custom-modal .modal-footer {
+    display: flex;
+    justify-content: center; 
+    background-color: transparent; 
+    border-bottom-left-radius: 8px; 
+    border-bottom-right-radius: 8px;
+    border-top: none; 
+}
+
+.custom-modal .btn-secondary {
+    background-color: rgb(16, 226, 9) ;
+    border: none;
+    border-radius: 4px; 
+    padding: 0.5rem 1rem; 
+    transition: background-color 0.3s ease;
+    margin-right: 10px; 
+}
+
+.custom-modal .btn-secondary:hover {
+    background-color: green;
+}
+
+.custom-modal .btn-danger {
+    background-color: #dc3545;
+    border: none;
+    border-radius: 4px; 
+    padding: 0.5rem 1rem; 
+    transition: background-color 0.3s ease;
+}
+
+.custom-modal .btn-danger:hover {
+    background-color: #c82333; 
+}
+
+/* Add transition effect */
+.custom-modal.fade .modal-dialog {
+    transform: translateY(-50px);
+    transition: transform 0.3s ease-out;
+}
+
+.custom-modal.show .modal-dialog {
+    transform: translateY(0);
+}
+
+/* Custom Modal Styles */
+.custom-modal .modal-dialog {
+    max-width: 500px;
+
+}
+
+.custom-modal .modal-content {
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    transition: transform 0.3s ease-out;
+    border: none;
+}
+
+.custom-modal .modal-header {
+    background-color: var(--primaryColour);
+    padding: 1rem 1.5rem;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    color: #fff;
+    font-weight: 900;
+    border-bottom: none;
+}
+
+.custom-modal .modal-header .close {
+    color: #fff;
+}
+
+.custom-modal .modal-body {
+    background-color: #fff;
+    padding: 20px;
+    margin: 10px 0;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.custom-modal .modal-footer {
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-top: none;
+}
+
+.custom-modal .btn-secondary {
+    background-color: #6c757d;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s ease;
+    margin-right: 10px;
+}
+
+.custom-modal .btn-secondary:hover {
+    background-color: green;
+}
+
+.custom-modal .btn-danger {
+    background-color: #dc3545;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.custom-modal .btn-danger:hover {
+    background-color: #c82333;
+}
+
+/* Add transition effect */
+.custom-modal.fade .modal-dialog {
+    transform: translateY(-50px);
+    transition: transform 0.3s ease-out;
+}
+
+.custom-modal.show .modal-dialog {
+    transform: translateY(0);
+}

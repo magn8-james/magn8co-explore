@@ -1,0 +1,204 @@
+.table
+{
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 0px;
+}
+
+.simpleTableHorizontalScroll
+{
+    overflow-x: auto;
+}
+
+.simpleTableHorizontalHide
+{
+    overflow-x: auto;
+    box-shadow: 0px 0px 6px 0px #00000077;
+    border-radius: 10px;
+}
+
+.simpleTablePrevPage,
+.simpleTableNextPage,
+.simpleTableThisPage,
+.simpleTableLastPage,
+.simpleTableOfText
+{
+    background-color: var(--secondaryColour);
+    color: white;
+    width: 30px;
+}
+
+.simpleTableThisPage
+{
+    background-color: var(--primaryColour);
+    color: white;
+}
+
+.simpleTablePrevPage,
+.simpleTableLastPage,
+.simpleTableThisPage,
+.simpleTableOfText
+{
+    border-right: 1px solid var(--secondaryColour);
+}
+
+.simpleTablePrevPage:hover,
+.simpleTableNextPage:hover,
+.simpleTableLastPage:hover
+{
+    cursor: pointer;
+    background-color: color-mix(in srgb, var(--secondaryColour) 70%, white 30%);
+}
+
+.simpleTablePrevPage.noMore,
+.simpleTableNextPage.noMore
+{
+    color: #777777;
+}
+
+.simpleTablePrevPage.noMore:hover,
+.simpleTableNextPage.noMore:hover,
+.simpleTableLastPage.noMore:hover
+{
+    cursor: auto;
+    background-color: var(--secondaryColour);
+}
+
+.simpleTablePageLength
+{
+    width: fit-content;
+}
+
+.sortableHeader:hover
+{
+    cursor: pointer;
+}
+
+.simpleTablePageControls
+{
+    border: 1px solid var(--secondaryColour); 
+    border-radius: 5px; 
+    overflow: hidden;
+}
+
+.simpleTableShowFilters
+{
+    margin-top: 2px;
+}
+
+.simpleTableFilterModal
+{
+    position: absolute;
+    width: 200px;
+    z-index: 3;
+}
+
+.simpleTableFilterList,
+.simpleTableFilterOptions
+{
+    width: 100%;
+    background-color: var(--secondaryColour);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.simpleTableFilterTitle:hover,
+.simpleTableFilterOption:hover
+{
+    background-color: var(--primaryColour);
+    color: white;
+    cursor: pointer;
+}
+
+.simpleTableFilterOverrule:hover
+{
+    background-color: transparent;
+    color: white;
+    cursor: default;
+}
+
+.simpleTableFilterOption input[type='checkbox']
+{
+    height: 16px;
+    width: 16px;
+}
+
+.simpleTableFilterTag
+{
+    background-color: var(--secondaryColour);
+    border-radius: 5px;
+    overflow: hidden;
+    height: 100%;
+    width: fit-content;
+}
+
+.simpleTableFilterTagTitle
+{
+    display: flex;
+    width: fit-content;
+    align-items: center;
+}
+
+.simpleTableTagRemove
+{
+    width: fit-content;
+    align-items: center;
+    text-align: center;
+}
+
+.simpleTableFilterTag:hover
+{
+    cursor: default;
+}
+
+.simpleTableTagRemove:hover
+{
+    cursor: pointer;
+    background-color: var(--primaryColour);
+    color: white;
+}
+
+.simpleTableRowHover
+{
+    transition-duration: 0.1s;
+}
+
+.simpleTable tbody .simpleTableRowHover:nth-child(odd):hover
+{
+    background-color: color-mix(in srgb, 
+        color-mix(in srgb, var(--secondaryColour) 20%, white 80%) 90%, 
+        #00000000 10%
+    );
+}
+
+.simpleTable tbody .simpleTableRowHover:nth-child(even):hover
+{
+    background-color: color-mix(in srgb, 
+        color-mix(in srgb, white 20%, white 80%) 90%, 
+        #00000000 10%
+    );
+}
+
+.simpleTableRowSelectCell
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none!important;
+    border-top: 1px solid #e9eccf!important;
+}
+
+.simpleTableRowSelectCell:has(.simpleTableRowSelectAll)
+{
+    padding-bottom: 10px;
+}
+
+.simpleTableRowSelect,
+.simpleTableRowSelectAll
+{
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    outline: 0;
+    border: none;
+}

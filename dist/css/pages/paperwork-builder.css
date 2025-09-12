@@ -1,0 +1,1404 @@
+.resize-handle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: white;
+  border: 1px solid #3498db;
+  border-radius: 50%;
+  z-index: 100;
+}
+
+.resize-handle-n {
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: n-resize;
+}
+
+.resize-handle-e {
+  right: -5px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: e-resize;
+}
+
+.resize-handle-s {
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: s-resize;
+}
+
+.resize-handle-w {
+  left: -5px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: w-resize;
+}
+
+.resize-handle-ne {
+  top: -5px;
+  right: -5px;
+  cursor: ne-resize;
+}
+
+.resize-handle-se {
+  bottom: -5px;
+  right: -5px;
+  cursor: se-resize;
+}
+
+.resize-handle-sw {
+  bottom: -5px;
+  left: -5px;
+  cursor: sw-resize;
+}
+
+.resize-handle-nw {
+  top: -5px;
+  left: -5px;
+  cursor: nw-resize;
+}
+
+.annotation-inner-handle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  cursor: move;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.move-indicator {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 4px;
+  border-radius: 50%;
+  opacity: 0.6;
+}
+
+.annotation-box.move-mode {
+  background-color: rgba(52, 152, 219, 0.2) !important;
+}
+
+.annotation-box.resize-mode {
+  background-color: rgba(230, 126, 34, 0.2) !important;
+}
+
+.edit-mode-indicator {
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  white-space: nowrap;
+  z-index: 5;
+  opacity: 0.8;
+}
+
+/* ===================================
+* PAPERWORK BUILDER STYLESHEET
+* ===================================
+* Table of Contents:
+* 1. Reset & Base Styles
+* 2. Layout & Container Styles
+* 3. Card Styles
+* 4. Header & Footer Styles
+* 5. PDF Viewer Styles
+* 6. Navigation Controls
+* 7. Annotation Panel Styles
+* 8. Fields & Categories Styles
+* 9. Annotation Box Styles
+* 10. Upload Card Styles
+* 11. Buttons & Controls
+* 12. Responsive Styles
+* 13. Zoom Controls
+* 14. Initial Upload Form 
+* ===================================
+*/
+
+/* ===================================
+* 1. RESET & BASE STYLES
+* ===================================
+*/
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.row {
+  margin: 0 !important;
+}
+
+.col-12,
+.col-md-12 {
+  padding: 0 !important;
+}
+
+/* ===================================
+* 2. LAYOUT & CONTAINER STYLES
+* ===================================
+*/
+.full-width-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 40px) !important;
+  /* Subtract footer height */
+  overflow: hidden;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.page-wrapper {
+  background-color: #f6f9fc;
+  padding-top: 0;
+}
+
+.container-fluid {
+  padding: 0;
+  height: 100%;
+}
+
+#viewerRow {
+  display: flex;
+  flex: 1;
+  height: calc(100vh - 40px) !important;
+  /* Subtract footer */
+  overflow: hidden;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* ===================================
+* 3. CARD STYLES
+* ===================================
+*/
+.card {
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  margin: 0;
+  background: transparent;
+  overflow: hidden;
+  height: 100%;
+}
+
+.card-header {
+  border-radius: 0 !important;
+  background: linear-gradient(45deg, #34495e, #2c3e50) !important;
+  padding: 1rem;
+  border: none;
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+.card-body {
+  padding: 0;
+  background: transparent;
+  height: calc(100% - 60px);
+  /* Subtract header height */
+}
+
+/* ===================================
+* 4. HEADER & FOOTER STYLES
+* ===================================
+*/
+.page-header {
+  /* display: none !important; */
+}
+
+#uploadHeader {
+  background: linear-gradient(45deg, #34495e, #2c3e50);
+  color: white;
+  padding: 1rem 2rem;
+  margin: 0 !important;
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+}
+
+.header-title::before {
+  content: "\f1c1";
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  margin-right: 10px;
+  font-size: 1.2em;
+  color: white;
+}
+
+.pdf-footer {
+  height: 40px;
+  background: linear-gradient(45deg, #34495e, #2c3e50);
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.footer-copyright {
+  z-index: 1;
+}
+
+.center-save-button {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: none;
+  justify-content: center;
+}
+
+body.pdf-loaded .center-save-button {
+  display: flex;
+}
+
+.back-button-container {
+  margin-left: auto;
+}
+
+.back-button {
+  padding: 0.6rem 1.2rem;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.15) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.back-button:hover {
+  background: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* ===================================
+* 5. PDF VIEWER STYLES
+* ===================================
+*/
+.my-pdf-panel {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  height: 100%;
+}
+
+.my-pdf-panel .card {
+  height: 100%;
+  border-radius: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.my-pdf-panel .card-header {
+  background: linear-gradient(45deg, #34495e, #2c3e50) !important;
+  border-radius: 0 !important;
+}
+
+.my-pdf-panel .card-body {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 60px);
+  /* Subtract header */
+}
+
+#pdfViewer {
+  flex: 1;
+  overflow-y: auto !important;
+  overflow-x: auto !important;
+  background-color: #f0f0f0;
+  position: relative;
+  height: 100%;
+}
+
+/* Panning cursor */
+#pdfViewer.panning {
+  cursor: grabbing !important;
+}
+
+.pdf-container {
+  margin: 0 auto;
+  position: relative;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: visible;
+}
+
+#pdfCanvas {
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+
+#annotationLayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: all;
+  z-index: 2;
+}
+
+/* ===================================
+* 6. NAVIGATION CONTROLS
+* ===================================
+*/
+.pagination-controls-wrapper {
+  padding: 10px 0;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 50px;
+}
+
+.page-info {
+  background: white;
+  padding: 0.5rem 1.25rem !important;
+  border-radius: 50px;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  margin: 0 0.75rem;
+  font-size: 1.1rem;
+  color: #495057;
+  white-space: nowrap;
+}
+
+.page-nav-tooltip {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  z-index: 1000;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.page-nav-tooltip:after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 6px solid rgba(0, 0, 0, 0.8);
+}
+
+/* ===================================
+* 7. ANNOTATION PANEL STYLES
+* ===================================
+*/
+.my-annotations-panel {
+  flex: 0 0 350px !important;
+  max-height: none !important;
+  background-color: #222d3a;
+  border-radius: 0 !important;
+  overflow: hidden;
+  height: 100% !important;
+}
+
+.my-annotations-panel.collapsed {
+  width: 50px;
+  overflow: hidden;
+}
+
+.my-annotations-panel .card {
+  background-color: transparent;
+  box-shadow: none;
+  margin-bottom: 0;
+  border-radius: 0 !important;
+  height: 100%;
+}
+
+.my-annotations-panel .card-header {
+  border-radius: 0 !important;
+  background: linear-gradient(45deg, #2c3e50, #34495e) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  justify-content: center !important;
+  text-align: center;
+  padding: 1rem !important;
+}
+
+.my-annotations-panel .card-header h4 {
+  color: white;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Card header center content */
+.card-header .d-flex {
+  width: 100%;
+  justify-content: center !important;
+}
+
+.card-header h4 {
+  flex: 0 0 auto;
+}
+
+#categoriesBody {
+  padding: 0;
+  height: calc(100% - 60px);
+  /* Subtract header height */
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) rgba(255, 255, 255, 0.05);
+}
+
+#categoriesList {
+  width: 100%;
+  padding-bottom: 20px;
+}
+
+/* Thin, modern scrollbar */
+#categoriesBody::-webkit-scrollbar {
+  width: 4px;
+}
+
+#categoriesBody::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+#categoriesBody::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+#categoriesBody::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Dark, slim scrollbar */
+.scrollable-categories::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollable-categories::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.scrollable-categories::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.scrollable-categories::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ===================================
+* 8. FIELDS & CATEGORIES STYLES
+* ===================================
+*/
+.category-section {
+  margin-bottom: 0;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.category-item {
+  padding: 0.9rem 1.2rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  border-bottom: none;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.category-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #3498db;
+}
+
+.category-item.expanded {
+  background-color: rgba(52, 152, 219, 0.1);
+  color: #3498db;
+  border-left: 3px solid #3498db;
+}
+
+.category-item i {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8em;
+  transition: transform 0.3s ease;
+}
+
+.category-item:hover i,
+.category-item.expanded i {
+  color: #3498db;
+}
+
+.fields-submenu {
+  background: rgba(0, 0, 0, 0.2);
+  border-top: none;
+  padding: 0;
+}
+
+.field-item {
+  padding: 0.8rem 1.5rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  border-left: 3px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.field-item:hover {
+  background-color: rgba(52, 152, 219, 0.1);
+  border-left-color: #3498db;
+  color: #3498db;
+}
+
+.field-item.active {
+  background-color: rgba(52, 152, 219, 0.3) !important;
+  border-left-color: #3498db !important;
+  color: white !important;
+  font-weight: 500;
+  position: relative;
+}
+
+.field-item.active::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #3498db;
+  animation: pulse 1.5s infinite;
+}
+
+.field-item i {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.7rem;
+}
+
+.field-item:hover i,
+.field-item.active i {
+  color: #3498db;
+}
+
+/* Annotation listings */
+.field-annotations {
+  padding-left: 1rem;
+  margin: 0;
+  border-left: 2px solid rgba(52, 152, 219, 0.3);
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.annotation-item {
+  padding: 0.5rem;
+  margin-bottom: 0.3rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  font-size: 0.85em;
+  transition: all 0.2s ease;
+}
+
+.annotation-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.annotation-item-content {
+  padding: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.annotation-item-content span {
+  flex: 1;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9em;
+}
+
+.annotation-item-content small {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ===================================
+* 9. ANNOTATION BOX STYLES
+* ===================================
+*/
+.annotation-box {
+  position: absolute;
+  border: 2px solid rgba(0, 168, 232, 0.7);
+  background: rgba(0, 168, 232, 0.1);
+  border-radius: 4px;
+  z-index: 10;
+  cursor: move !important;
+  transition: all 0.2s ease;
+}
+
+.annotation-box:hover {
+  border-color: #00a8e8;
+  background: rgba(0, 168, 232, 0.2);
+}
+
+.annotation-box.highlighted {
+  border: 3px solid #ff9500 !important;
+  background: rgba(255, 149, 0, 0.15) !important;
+  box-shadow: 0 0 10px rgba(255, 149, 0, 0.3);
+  z-index: 100;
+}
+
+.annotation-box.editable {
+  border: 3px solid #ff5722 !important;
+  /* Bright orange border */
+  background: rgba(255, 87, 34, 0.15) !important;
+  /* Orange background */
+  box-shadow: 0 0 20px rgba(255, 87, 34, 0.4),
+    0 0 0 2px rgba(255, 255, 255, 0.5) !important;
+  /* Glowing effect */
+  cursor: move !important;
+  animation: pulse-edit 1.5s infinite alternate;
+  /* Pulsing animation */
+  z-index: 200 !important;
+  /* Ensure it's on top */
+}
+
+.annotation-box.editable .annotation-inner-handle {
+  cursor: move !important;
+}
+
+.annotation-box.editable:hover {
+  outline: 2px solid #00a8e8;
+}
+
+.annotation-label {
+  position: absolute;
+  top: -24px;
+  left: 0;
+  background: rgba(0, 168, 232, 0.9);
+  color: white;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 11;
+}
+
+.annotation-inner-handle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  cursor: move !important;
+  z-index: 1;
+}
+
+.annotation-controls {
+  display: flex !important;
+  position: static;
+  gap: 4px;
+}
+
+.annotation-box.editable > * {
+  pointer-events: none;
+}
+
+.annotation-box.editable .annotation-controls button {
+  pointer-events: all;
+}
+
+.annotation-box.editable::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  right: -8px;
+  bottom: -8px;
+  border: 2px dashed #ff5722;
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+/* Add styles for the drawing state */
+.annotation-box.drawing-in-progress {
+  border: 2px dashed #00a8e8 !important;
+  background: rgba(0, 168, 232, 0.2) !important;
+  cursor: crosshair !important;
+}
+
+.annotation-box.editable:hover::before {
+  border-color: #00a8e8;
+}
+
+.annotation-box.editable .annotation-controls {
+  z-index: 2;
+  display: flex;
+}
+
+.pdf-box-controls {
+  position: absolute;
+  top: -35px;
+  right: 0;
+  display: none;
+  background: white;
+  padding: 4px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 12;
+}
+
+.annotation-box.editable .pdf-box-controls {
+  display: flex;
+  gap: 4px;
+}
+
+/* ===================================
+* 10. UPLOAD CARD STYLES
+* ===================================
+*/
+.upload-container {
+  width: 100%;
+  max-width: 100% !important;
+  padding: 0;
+  margin: 0;
+  height: calc(100vh - 40px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f6f9fc;
+}
+
+.upload-card {
+  max-width: 800px;
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 136, 204, 0.15);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.upload-card-header {
+  background: linear-gradient(45deg, #34495e, #2c3e50) !important;
+  padding: 1.5rem 2rem;
+  border: none;
+}
+
+.upload-card-header h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.upload-card-header h4 i {
+  margin-right: 10px;
+  font-size: 1.2em;
+}
+
+.upload-card-body {
+  padding: 0;
+}
+
+.drop-area {
+  padding: 3rem 2rem;
+  border: 2px dashed rgba(0, 168, 232, 0.3);
+  border-radius: 12px;
+  margin: 2rem;
+  position: relative;
+  transition: all 0.3s ease;
+  background: rgba(0, 168, 232, 0.03);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+}
+
+.drop-area::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 168, 232, 0.03),
+    rgba(0, 119, 204, 0.03)
+  );
+  border-radius: 10px;
+  z-index: -1;
+}
+
+.drop-area:hover {
+  border-color: rgba(0, 168, 232, 0.6);
+  background: rgba(0, 168, 232, 0.05);
+  transform: translateY(-2px);
+}
+
+.drop-area.active {
+  border-color: #00a8e8;
+  background: rgba(0, 168, 232, 0.08);
+}
+
+.upload-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(0, 168, 232, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.upload-icon i {
+  font-size: 2.5rem;
+  color: #00a8e8;
+}
+
+.drop-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.drop-subtitle {
+  font-size: 1rem;
+  color: #7f8c8d;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  max-width: 80%;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background: rgba(0, 168, 232, 0.08);
+  border-radius: 8px;
+  max-width: 80%;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.file-info.visible {
+  opacity: 1;
+}
+
+.file-info i {
+  font-size: 1.5rem;
+  color: #00a8e8;
+  margin-right: 12px;
+}
+
+.file-name {
+  color: #2c3e50;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+/* ===================================
+* 11. BUTTONS & CONTROLS
+* ===================================
+*/
+.btn-custom {
+  background: linear-gradient(45deg, #34495e, #2c3e50) !important;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover:not(.disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 119, 204, 0.2);
+}
+
+.btn-custom.disabled {
+  background: linear-gradient(45deg, #98d2ea, #98c2ea) !important;
+  cursor: not-allowed;
+  pointer-events: auto;
+  opacity: 0.7;
+}
+
+.annotation-controls .btn {
+  padding: 4px 8px;
+  font-size: 0.8em;
+}
+
+.annotation-item .btn {
+  padding: 4px 8px;
+  font-size: 0.8em;
+}
+
+.upload-btn {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background: linear-gradient(45deg, #34495e, #2c3e50) !important;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-btn:hover {
+  background: linear-gradient(45deg, #2c3e50, #1a252f) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(44, 62, 80, 0.3);
+}
+
+.upload-btn i {
+  margin-right: 8px;
+}
+
+.footer-save-btn {
+  padding: 6px 20px;
+  background: #00a8e8;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.footer-save-btn:hover {
+  background: #0088cc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Hide old save button */
+#saveAnnotations {
+  display: none !important;
+}
+
+.my-annotations-panel .annotation-controls .btn {
+  padding: 4px 8px;
+  font-size: 0.8em;
+  border-radius: 3px;
+  border: none;
+}
+
+.my-annotations-panel .edit-annotation-btn {
+  background-color: #3498db;
+  color: white;
+}
+
+.my-annotations-panel .edit-annotation-btn:hover {
+  background-color: #2980b9;
+}
+
+.my-annotations-panel .delete-annotation-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.my-annotations-panel .delete-annotation-btn:hover {
+  background-color: #c0392b;
+}
+
+/* ===================================
+* 12. RESPONSIVE STYLES
+* ===================================
+*/
+@media (max-width: 992px) {
+  .my-annotations-panel {
+    width: 250px;
+  }
+
+  #viewerRow {
+    flex-direction: column;
+  }
+
+  .my-annotations-panel,
+  .my-pdf-panel {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .upload-container {
+    padding: 1rem;
+  }
+
+  .drop-area {
+    padding: 2rem 1rem;
+    margin: 1rem;
+    min-height: 220px;
+  }
+
+  .upload-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .upload-icon i {
+    font-size: 2rem;
+  }
+
+  .drop-title {
+    font-size: 1.2rem;
+  }
+}
+
+/* ===================================
+* 13. Zoom controls
+* ===================================
+*/
+
+.zoom-controls {
+  display: flex;
+  align-items: center;
+  margin: 0 20px;
+  white-space: nowrap;
+}
+
+#zoomLevel {
+  min-width: 60px;
+  text-align: center;
+  margin: 0 5px;
+  font-weight: 500;
+}
+
+/* ===================================
+* 14. initial upload form controls
+* ===================================
+*/
+
+/* Form styling */
+.upload-card-body form {
+  padding: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #495057;
+  background-color: #fff;
+  background-clip: padding-box;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-control:focus {
+  color: #495057;
+  background-color: #fff;
+  border-color: #80bdff;
+  outline: 0;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Submit button styling */
+#submitPaperwork {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background: linear-gradient(45deg, #34495e, #2c3e50) !important;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#submitPaperwork:hover:not(:disabled) {
+  background: linear-gradient(45deg, #2c3e50, #1a252f) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(44, 62, 80, 0.3);
+}
+
+#submitPaperwork:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#submitPaperwork i {
+  margin-right: 8px;
+}
+
+/* Adjusted drop area */
+.drop-area {
+  margin: 1.5rem 0;
+  padding: 2rem;
+}
+
+/* File info display */
+.file-info {
+  display: flex;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background: rgba(0, 168, 232, 0.08);
+  border-radius: 8px;
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Loading spinner */
+#uploadSpinner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  color: white;
+}
+
+#uploadSpinner p {
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+#uploadSpinner::after {
+  content: "";
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Additional CSS for multiple PDF upload */
+
+/* Upload mode toggle */
+.upload-mode-switch {
+  margin-bottom: 1.5rem;
+}
+
+.upload-mode-switch .btn-group {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.upload-mode-switch .btn {
+  flex: 1;
+  transition: all 0.3s ease;
+}
+
+/* PDF file list */
+.file-list-container {
+  margin-top: 2rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.pdf-file-list {
+  max-height: 300px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.pdf-file-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.pdf-file-list::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+.pdf-file-list::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+.pdf-list-item {
+  padding: 0.75rem 1rem;
+  transition: background-color 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.pdf-list-item:hover {
+  background-color: #f8f9fa;
+  border-left-color: #3498db;
+}
+
+.drag-handle {
+  cursor: grab;
+  color: #aaa;
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+}
+
+.pdf-list-item:hover .drag-handle {
+  background-color: #f0f0f0;
+  color: #666;
+}
+
+.file-details {
+  margin-left: 0.5rem;
+}
+
+.file-name {
+  font-weight: 500;
+  word-break: break-word;
+  color: #333;
+}
+
+.file-size {
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+.remove-file {
+  opacity: 0.6;
+  transition: all 0.2s ease;
+}
+
+.remove-file:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Ghost element during dragging */
+.sortable-ghost {
+  background-color: #e9f7fe !important;
+  opacity: 0.8;
+}
+
+/* Chosen element during dragging */
+.sortable-chosen {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Multiple upload drop area */
+#multi-drop-area.active {
+  border-color: #3498db;
+  background: rgba(52, 152, 219, 0.1);
+}
+
+/* Make the drop area more distinct in multiple mode */
+#multi-drop-area {
+  background: rgba(52, 152, 219, 0.05);
+}
+
+#multi-drop-area .upload-icon {
+  background: rgba(52, 152, 219, 0.15);
+}
+
+/* ===================================
+* ANIMATIONS
+* ===================================
+*/
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(52, 152, 219, 0.7);
+  }
+
+  70% {
+    box-shadow: 0 0 0 6px rgba(52, 152, 219, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(52, 152, 219, 0);
+  }
+}
+
+/* Add animations */
+@keyframes pulse-edit {
+  0% {
+    box-shadow: 0 0 15px rgba(255, 87, 34, 0.3),
+      0 0 0 1px rgba(255, 255, 255, 0.3);
+  }
+
+  100% {
+    box-shadow: 0 0 25px rgba(255, 87, 34, 0.5),
+      0 0 0 2px rgba(255, 255, 255, 0.6);
+  }
+}
