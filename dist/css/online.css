@@ -1,0 +1,272 @@
+/* Add your custom CSS here */
+.referralBanner {
+    background-color: rgba(29,28,60,1);
+    margin-top: 70px;
+    min-height: 350px;
+    color: #FFFFFF;
+}
+
+.referralBannerTitle {
+    width: 85%;
+    margin-left: 10%;
+    font-size: 3rem;
+    text-wrap: pretty;
+}
+
+.referralBannerText {
+    width: 85%;
+    margin-left: 10%;
+    margin-top: 20px;
+    text-wrap: pretty;
+}
+
+.referralSectionTitle {
+    font-size: 2.6rem;
+    margin-top: 20px;
+    color: rgba(29,28,60,1);
+}
+
+.titleWhite {
+    color: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Roboto', sans-serif;
+    overscroll-behavior: none;
+}
+
+body {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+#main-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+
+footer {
+    margin-top: auto;
+}
+
+
+hr {
+    width: 100%; /* Adjust width as needed */
+    border: 0.5px solid #E2E8F0; /* Adjust border size and color as needed */
+    margin: 0.5rem 0; /* Adjust margin as needed */
+}
+
+/* header and navbar */
+.header {
+    border-bottom: 1px solid #E2E8F0;
+    position: static;
+    top: 0;
+    background: white;
+    z-index: 1000;
+}
+
+.navbar {
+    background-color: var(--primaryColour);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    position: relative;
+    z-index: 1;
+    overscroll-behavior: contain;
+}
+
+.hamburger {
+    display: none;
+}
+
+.nav-logo {
+    color: white;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    transition: all 0.3s ease-in-out;
+    background-color: white;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    padding-top: 1rem;
+    position: fixed;
+    top: 102.75px;
+    right: -300px; /* Initially hidden on the right */
+    height: calc(100% - 102.75px); /* Adjust height to fit within the viewport */
+    width: 225px;
+    max-width: 50%;
+    background-color: #fff;
+    transition: right 0.7s ease-in-out;
+    z-index: 9999;
+    box-shadow: -10px 0 27px rgba(0, 0, 0, 0.05);
+    overflow-y: auto; 
+    overscroll-behavior-y: contain;
+
+}
+
+.nav-menu.active {
+    right: 0; /* Slide in from the right */
+}
+
+.nav-item {
+    width: 100%; /* Full width */
+    padding: 1px 1px; /* Add padding for clickable area */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition for background and text color */
+    
+}
+
+.nav-item:hover {
+    background-color: #e2e8f0; /* Change background color on hover */
+    color: #482ff7; /* Change text color on hover */
+}
+
+.nav-item:active {
+    background-color: #482ff7; /* Change background color when clicked */
+    color: #ffffff; /* Change text color when clicked */
+}
+
+.nav-link {
+    
+    font-weight: 400;
+    color: #475569;
+}
+
+.nav-link:hover {
+    color: #482ff7;
+}
+
+.nav-logo {
+    font-size: 2.1rem;
+    font-weight: 500;
+    color: #482ff7;
+}
+
+.close-btn {
+    align-self: flex-end;
+    padding-right: 1.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+body.menu-active {
+    overflow: hidden; /* Prevent body from scrolling when menu is active */
+    position: fixed;
+    width: 100%;
+}
+
+html.menu-active {
+    overflow: hidden;
+    height: 100%;
+}
+
+
+
+
+@media only screen and (max-width: 959px) {
+
+    .process {
+        display: none !important;
+    }
+  
+    .nav-menu {
+        display: none;
+    }
+
+    .nav-menu.active {
+        display: flex;
+        right: 0; /* Slide in from the right */
+    }
+
+    .nav-item {
+     
+        width: 100%; /* Full width */
+       
+    }
+
+    .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+
+    .assessment-detail{
+        display: none;
+    }
+
+    /* animation */
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
+
+@media only screen and (min-width: 960px) {
+
+   
+    .nav-menu {
+        display: none; /* Hide nav menu on larger screens */
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+ 
+    
+    #main-wrapper{
+        margin-top: 20px;
+    }
+
+  
+}
+
+@media (min-width: 577px) and (max-width: 959px) {
+   
+    .nav-menu {
+        top: 132.75px;
+        height: calc(100% - 132.75px); /* Adjust height to fit within the viewport */
+    }
+}
+
+
+
+
+
+
+

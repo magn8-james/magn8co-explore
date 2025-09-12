@@ -1,0 +1,422 @@
+:root
+{
+    --primaryColour: #021327;
+    --textColour: #FFFFFF;
+    --highlightColour: #4EC4E0;
+}
+
+body
+{
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--primaryColour);
+    color: var(--textColour);
+}
+
+.hubNav
+{
+    display: flex;
+    width: 100%;
+    height: 60px;
+}
+
+.hubNav img
+{
+    height: 100%;
+}
+
+.navItems
+{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: calc(100% - 296px);
+    height: 100%;
+}
+
+.navItems .navItem
+{
+    height: calc(100% - 2px);
+    width: auto;
+    padding: 0px 20px;
+    color: var(--textColour);
+    border-bottom: 2px solid var(--primaryColour);
+
+    line-height: 58px;
+    font-size: 1.2rem;
+}
+
+.navItems .navItem:hover
+{
+    color: var(--textColour);
+    border-bottom: 2px solid var(--textColour);
+    cursor: pointer;
+}
+
+.navItems .navCurrent
+{
+    color: var(--highlightColour);
+    background-color: #FFFFFF11;
+    border-bottom: 2px solid var(--highlightColour);
+}
+
+.hubTab
+{
+    width: 100%;
+}
+
+/* Portal Tab */
+
+.cardList, .portalButtons
+{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.cards
+{
+    padding-top: 10px;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    width: 100%;
+    height: calc(100vh - 190px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 4;
+}
+
+.portalButtons
+{
+    align-items: end;
+}
+
+.portalCard
+{
+    width: 90%;
+    height: auto;
+    padding: 10px;
+
+    background-color: #FFFFFF11;
+    color: var(--textColour);
+
+    border-radius: 5px;
+    border: 1px solid #FFFFFF19;
+    box-shadow: 0PX 2px 4px 0px #00000099;
+    transition-duration: 0.2s;
+}
+
+.portalCard:hover
+{
+    scale: 1.05;
+    rotate: 1deg;
+}
+
+.pcTitle
+{
+    width: 100%;
+    height: auto;
+
+    font-size: 1.3rem;
+    transition-duration: 0.2s;
+}
+
+.hubAbbr
+{
+    color: var(--highlightColour);
+    background-color: #FFFFFF11;
+    border-radius: 4px;
+    padding: 3px;
+}
+
+.pcTasks
+{
+    width: 100%;
+    height: auto;
+
+    color: #FFFFFFAA;
+    font-size: 1rem;
+
+    text-overflow: ellipsis;
+}
+
+.portalButtons .pcButton, .portalDropdowns .pcButton, .ticketDropdowns .pcButton
+{
+    width: calc(100% - 20px);
+    height: auto;
+    padding: 7px 10px 5px 10px;
+
+    background-color: var(--highlightColour);
+    border-radius: 5px;
+    box-shadow: 0px 2px 4px 0px #00000099;
+    color: #000000;
+    text-align: center;
+    transition-duration: 0.1s;
+}
+
+.btn-hub
+{
+    background-color: var(--highlightColour);
+    color: #000000;
+    box-shadow: 0px 2px 4px 0px #00000099;
+}
+
+.portalButtons .pcButton:hover, .portalDropdowns .pcButton:hover
+{
+    color: var(--textColour);
+    cursor: pointer;
+}
+
+/* Library Tab */
+
+.articleTitle
+{
+    width: 100%;
+    text-align: center;
+}
+
+.articleList
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    height: auto;
+}
+
+.article
+{
+    width: 20%;
+    min-width: 300px;
+}
+
+.article:hover
+{
+    cursor: pointer;
+}
+
+.article:hover .pcTitle
+{
+    color: var(--textColour);
+}
+
+.pcRight
+{
+    text-align: right;
+}
+
+.toolBar
+{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 10px;
+}
+
+/* Workflow Tab */
+
+.ticketDrop
+{
+    background-color: transparent;
+    color: var(--textColour);
+    border: 1px solid var(--highlightColour);
+    min-height: 30px;
+}
+
+.ticketDrop:focus
+{
+    background-color: transparent;
+    color: var(--textColour);
+    border: 1px solid var(--highlightColour);
+    min-height: 30px;
+}
+
+.ticketDrop:focus option
+{
+    color: black;
+}
+
+.ticketDropdowns .ticketBtn
+{
+    display: block;
+    max-width: 150px;
+}
+
+/* tickets */
+
+.ticketTitles
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 10px;
+}
+
+.ticketTitle
+{
+    width: 155px;
+    text-align: center;
+}
+
+.ticket
+{
+    width: 100%;
+}
+
+.ticket:hover
+{
+    rotate: 0deg;
+    scale: 1.01;
+}
+
+.ticketDetails
+{
+    background-color: #FFFFFF11;
+    border-radius: 5px;
+    border: 1px solid #FFFFFF19;
+}
+
+.ticketSelect
+{
+    margin-bottom: 0;
+}
+
+.ticketDropdowns
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 10px;
+}
+
+.ticketDrop2
+{
+    max-width: 150px;
+}
+
+.ticketLine
+{
+    border-color: #FFFFFF99;
+}
+
+.ticketMessage
+{
+    width: 100%;
+    height: auto;
+    padding: 5px;
+
+    background-color: #FFFFFF11;
+    border: 1px solid #FFFFFF19;
+    border-radius: 5px;
+}
+
+.ticketMessage .messageUser, .ticketDetailsTitle
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Search */
+
+.search
+{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.searchBox
+{
+    width: 400px;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    border: none;
+    box-shadow: 0px 2px 4px 0px #00000099;
+}
+
+/* Dashboard */
+
+#example thead
+{
+    background-color: var(--highlightColour);
+    color: #000000;
+}
+
+#example
+{
+    border: 1px solid #FFFFFF19;
+    border-radius: 5px;
+    overflow: hidden;
+    font-size: 16px;
+}
+
+#example td
+{
+    background-color: #FFFFFF11;
+    color: var(--textColour);
+    border-top: 1px solid #FFFFFF19;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar 
+{
+    width: 6px;
+}
+
+::-webkit-scrollbar-track 
+{
+    background: var(--primaryColour);
+}
+
+::-webkit-scrollbar-thumb 
+{
+    background: var(--highlightColour);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover 
+{
+    background: var(--highlightColour);
+}
+
+/* Tables */
+
+.hubTable
+{
+    border-collapse: collapse;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid #FFFFFF11;
+}
+
+.hubTable tbody tr:nth-of-type(odd)
+{
+    background-color: transparent;
+    color: var(--textColour);
+}
+
+.hubTable tbody tr:nth-of-type(even)
+{
+    background-color: #FFFFFF11;
+    color: var(--textColour);
+}
+
+.hubTable tbody tr td
+{
+    border: none;
+}
+
+.hubTable thead tr th
+{
+    background-color: var(--highlightColour);
+    border: none;
+}
