@@ -1,7 +1,7 @@
 <?php
 define('PATH', dirname(__FILE__));
 define('FILEPATH', "/home/magn8co/files/launch");
-require_once PATH . '/vendor/autoload.php';
+require_once PATH . '/../vendor/autoload.php';
 require_once PATH . '/inc/connection.php';
 require_once PATH . '/inc/session.php';
 require_once PATH . '/inc/functions.php';
